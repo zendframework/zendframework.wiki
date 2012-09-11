@@ -80,6 +80,23 @@ Wiki:
     
 ### Gained Features From Github
 
+* Social nature (Fits with our code platform philosophy)
+* Built-in userbase
+* Well known platform
+    * known featureset and workflows
+* Issues:
+    * Direct connection between Issues and Code/Pull-Request
+* Wiki:
+    * wiki is also a git repository
 
+## Proposed Path Forward
+
+### Porting Issues
+
+TBD.
+
+### Porting Wiki
+
+TBD.
 
 
