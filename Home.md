@@ -1,0 +1,1 @@
+Welcome to the zf2 wiki!
