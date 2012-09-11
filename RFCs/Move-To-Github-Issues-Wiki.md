@@ -1,0 +1,83 @@
+# RFC: Moving from Jira & Confluence To Github Issues / Wiki
+
+
+## Summary
+
+Currently, there is a disconnect between where we host our issues and where the code lives.  Our canonical issues are still (as it was in ZF1) located in JIRA http://framework.zend.com/issues/.  Github has a built in issue tracker and wiki that the ZF2 repository currently has turned off.  
+
+The disconnect is that by using an external tool like Jira, we lose out when it comes to these various aspects:
+
+* linking of a new issue to the codebase in the form of component/path affected
+* linking of a proposed/pull request fix to an existing issue
+* 2 separate discussions can now happen, in different places
+* Jira encourages patches, whereas Github encourages fork/edit/pull
+
+While there is less of a disconnect on the wiki, there are fewer people utilizing the wiki on a regular basis.  This is primarily due to the fact that in order to developer document something, we've trended to putting README files into the actual repository.  For the few interactions we have where we need a wiki, github wiki suites our needs.
+
+## Details
+
+
+### Motivation
+
+
+Jira is a fantastic product when used in conjunction with it's other suite of tools: Confluence, Crowd and Crucible.  One of the problems with Jira is from an organizational standpoint, running any of the Atlassian tools requires some knowledge of how Java and the JVM works, especially in a public facing, high traffic, single server environment.  The Zend Framework team has periodically had to delve deep into Atlassian toolset to fix issues that occasionally crop up- this tends to put a strain on the team as there are few people with few cycles that know enough about Java/JVM/Atlassian to effectively administer this application.
+
+Additionally, the drastic and fundamental changes that are happening within the Jira and Confluence product lines make upgrading to newer versions a major blocker.
+
+### Existing Jira Features
+
+Issue Tracker:
+
+* Following basic information: Subject, Body, Discussion, Code Linking, Status/Resolution, Reporter, Type of Issue
+* Complex:
+    * Milestones
+    * Assignment to individual
+    * Component Affected
+    * Affected Versions
+    * Workflows:
+        * Apply patch to multiple branches
+        * Build passed
+    * Priority and Planning
+    * Watching
+    * Voting
+* Reporting:
+    * Unresolved issues
+    * Specialized list of issues (by search or explicit list)
+    * New Since [Yesterday,Week,Year,...]
+    * Fixed in Release
+* Actions
+    * automatic (or semi-automatic) assignments based on criteria
+
+Wiki:
+
+* Standard wiki features
+* Vote tracking module
+* Other "simple" plugins:
+    * Time / countdowns
+* RFC tracking
+* Hierarchical Pages / Sections
+* Page workflows
+
+### Missing Features In Github
+
+Issues:
+
+* Component Affected
+* Affected Versions?
+* Priority?
+* Voting (But Adding A comment has been a common workflow)
+* Reporting:
+    * Specialized list of issues?
+* Actions:
+    * automatic assignment
+
+Wiki:
+
+* Voting
+* Page workflows
+    
+### Gained Features From Github
+
+
+
+
