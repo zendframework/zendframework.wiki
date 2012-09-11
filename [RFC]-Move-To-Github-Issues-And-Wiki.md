@@ -1,4 +1,3 @@
-
 By: [Ralph Schindler](http://github.com/ralphschindler)
 
 ## Summary
