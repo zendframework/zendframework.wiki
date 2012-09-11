@@ -1,5 +1,6 @@
 # RFC: Moving from Jira & Confluence To Github Issues / Wiki
 
+By: [Ralph Schindler](http://github.com/ralphschindler)
 
 ## Summary
 
