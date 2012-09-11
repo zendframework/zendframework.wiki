@@ -75,6 +75,7 @@ Wiki:
 
 * Voting
 * Page workflows
+* Only a single namespace
     
 ### Gained Features From Github
 
