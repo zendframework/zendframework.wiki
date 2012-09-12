@@ -59,7 +59,7 @@ Wiki:
 
 ### Missing Features In Github
 
-Issues:
+Issues: // We could use tags for some of this @Maks3w
 
 * Component Affected
 * Affected Versions?
@@ -96,5 +96,4 @@ TBD.
 ### Porting Wiki
 
 TBD.
-
 
