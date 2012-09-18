@@ -69,7 +69,7 @@ Issues: // We could use tags for some of this @Maks3w
     * Specialized list of issues?
 * Actions:
     * automatic assignment
-* Linking pull requests to existing issues 
+* Linking pull requests to existing issues
 
 Wiki:
 
@@ -114,7 +114,10 @@ Considerations:
 
 Considerations:
 
-* Should we consider a non-GitHub issue tracker like docuwiki?
+* Should we consider a non-GitHub issue tracker like docuwiki and self-host?
+* Should we port both ZF1 and ZF2 content?
+    * Is there any readily used content in ZF1 that needs to be ported? (Translator pages?)
+    * Can all ZF1 Proposals go away?
 
 
 
