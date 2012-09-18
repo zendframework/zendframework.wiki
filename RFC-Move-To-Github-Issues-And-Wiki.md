@@ -69,6 +69,7 @@ Issues: // We could use tags for some of this @Maks3w
     * Specialized list of issues?
 * Actions:
     * automatic assignment
+* Linking pull requests to existing issues 
 
 Wiki:
 
@@ -91,9 +92,29 @@ Wiki:
 
 ### Porting Issues
 
-TBD.
+1. Turn on Github Issues
+2. Create corresponding labels for issue tags
+    * labels for components
+    * labels for type? (feature, defect, etc)
+3. Ensure milestones are correct
+4. Write script to pull issues from Jira an insert into GitHub
+    * Map component to labels
+    * Assign to correct assignee
+    * Give all issues default milestone
+5. Visit issues and triage
+
+Considerations:
+
+* Do we port closed issues? I tend to think not.
 
 ### Porting Wiki
 
-TBD.
+1. Determine which content needs to be exist in the wiki.
+2. Flatten structure to work within GitHub
+
+Considerations:
+
+* Should we consider a non-GitHub issue tracker like docuwiki?
+
+
 
