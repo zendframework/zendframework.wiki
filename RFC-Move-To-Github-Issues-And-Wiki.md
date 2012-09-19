@@ -11,7 +11,7 @@ The disconnect is that by using an external tool like Jira, we lose out when it 
 * 2 separate discussions can now happen, in different places
 * Jira encourages patches, whereas Github encourages fork/edit/pull
 
-While there is less of a disconnect on the wiki, there are fewer people utilizing the wiki on a regular basis.  This is primarily due to the fact that in order to developer document something, we've trended to putting README files into the actual repository.  For the few interactions we have where we need a wiki, github wiki suites our needs.
+While there is less of a disconnect on the wiki, there are fewer people utilizing the wiki on a regular basis.  This is primarily due to the fact that to document developer processes, we've trended towards putting README files into the actual repository.  For the few interactions we have where we need a wiki, github wiki suits our needs.
 
 ## Details
 
@@ -19,9 +19,9 @@ While there is less of a disconnect on the wiki, there are fewer people utilizin
 ### Motivation
 
 
-Jira is a fantastic product when used in conjunction with it's other suite of tools: Confluence, Crowd and Crucible.  One of the problems with Jira is from an organizational standpoint, running any of the Atlassian tools requires some knowledge of how Java and the JVM works, especially in a public facing, high traffic, single server environment.  The Zend Framework team has periodically had to delve deep into Atlassian toolset to fix issues that occasionally crop up- this tends to put a strain on the team as there are few people with few cycles that know enough about Java/JVM/Atlassian to effectively administer this application.
+Jira is a fantastic product when used in conjunction with its other suite of tools: Confluence, Crowd and Crucible.  One of the problems with Jira is from an organizational standpoint: running any of the Atlassian tools requires some knowledge of how Java and the JVM works, especially in a public facing, high traffic, single server environment.  The Zend Framework team has periodically had to delve deep into Atlassian toolset to fix issues that occasionally crop up; this tends to put a strain on the team as there are few people with few cycles that know enough about Java/JVM/Atlassian to effectively administer these applications.
 
-Additionally, the drastic and fundamental changes that are happening within the Jira and Confluence product lines make upgrading to newer versions a major blocker.
+Additionally, the drastic and fundamental changes that are happening within the Jira and Confluence product lines make upgrading to newer versions a major blocker. Specifically: newer versions of Confluence no longer utilize nor store wiki formatted code, and plugins we use such as the voting plugin no longer work, meaning we lose all voting records. Since newer versions of Jira require newer versions of Confluence in order to bridge the products, we're stuck with the inability to upgrade either.
 
 ### Existing Jira Features
 
@@ -51,11 +51,8 @@ Wiki:
 
 * Standard wiki features
 * Vote tracking module
-* Other "simple" plugins:
-    * Time / countdowns
-* RFC tracking
 * Hierarchical Pages / Sections
-* Page workflows
+* Page workflows/templates
 
 ### Missing Features In Github
 
@@ -73,7 +70,7 @@ Issues: // We could use tags for some of this @Maks3w
 
 Wiki:
 
-* Voting
+* Voting (though this could be moved outside the wiki)
 * Page workflows
 * Only a single namespace
     
@@ -114,10 +111,10 @@ Considerations:
 
 Considerations:
 
-* Should we consider a non-GitHub issue tracker like docuwiki and self-host?
+* Should we consider a non-GitHub issue tracker like dokuwiki and self-host?
 * Should we port both ZF1 and ZF2 content?
     * Is there any readily used content in ZF1 that needs to be ported? (Translator pages?)
-    * Can all ZF1 Proposals go away?
+    * Can all ZF1 Proposals go away? (Since no new features are allowed on the ZF1 tree, closing all but accepted proposals may make sense.)
 
 
 
