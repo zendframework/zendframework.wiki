@@ -103,6 +103,9 @@ Wiki:
 Considerations:
 
 * Do we port closed issues? I tend to think not.
+* Porting and coding missing features can mostly be attained by leveraging an API developed by myself:
+    * https://github.com/ralphschindler/GitHubAPIv3
+    * And the web-app consuming this API: http://hardcoreforking.org/zendframework/zf2/pulls/
 
 ### Porting Wiki
 
