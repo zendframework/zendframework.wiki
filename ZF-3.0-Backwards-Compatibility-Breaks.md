@@ -1,0 +1,1 @@
+This page should be used for listing all of the known backwards compatibility breaks being introduced in ZF3. As each change is introduced in a PR, it should be added to this page so that we can eventually make a comprehensive ZF2->ZF3 migration guide.
