@@ -52,6 +52,8 @@ InputFilterResult is serializable and also implement PHP 5.4 JsonSerializable in
 
 ## Hydrators (WIP)
 
+## Forms (WIP)
+
 ## Service manager (WIP)
 
 ## Event manager (WIP)
