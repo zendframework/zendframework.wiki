@@ -1,1 +1,52 @@
 This page should be used for listing all of the known backwards compatibility breaks being introduced in ZF3. As each change is introduced in a PR, it should be added to this page so that we can eventually make a comprehensive ZF2->ZF3 migration guide.
+
+## Input filters (work-in-progress)
+
+* InputFilter component were rewrite with performance in mind and to clean the massive amount of code that was added through the time.
+* InputFilter class have been renamed to InputCollection to better reflect its purpose.
+* InputCollection now just extends Input, so they can have validators and filters attached.
+* Validation groups are now completely decoupled from the input collection. For instance, if you want to create an array validation group (previous default behaviour):
+
+```php
+$inputCollection = new InputCollection();
+$validationGroup = new ArrayFilterIterator($inputCollection, array('field1', 'field2');
+$inputCollection->setValidationGroupFilter($validationGroup);
+```
+
+This requires a bit more typing but is much more efficient and flexible. ZF3 comes with several built-in validation group filter iterators: NoOpFilterIterator, ArrayFilterIterator, CallableFilterIterator and RegexFilterIterator.
+
+* Input and InputCollection are now completely stateless. This has several implications. First of all, the same input collection or input can be reused multiple times, hence reducing the need to have shared instances. Validation result and filtered value are wrapped around an "InputFilterResult" object, that defines the isValid, getRawData, getData and getErrorMessages methods:
+
+```php
+// ... create the input collection
+$inputFilterResult = $inputCollection->runAgainst(array('field1' => 'value1'));
+
+if ($inputFilterResult->isValid()) {
+   $values = $inputFilterResult->getData(); // or getRawData();
+} else {
+   $error = $inputFilterResult->getErrorMessages();
+}
+```
+
+InputFilterResult is serializable and also implement PHP 5.4 JsonSerializable interface, so you can do: json_encode($inputFilterResult), and it will automatically serialize the error messages.
+
+* The InputCollection now does less things and has lost some minor functionalities. However, as the new architecture is much more flexible and decoupled, it should be easier to create your own logic without touching the codebase.
+* The InputFilterPluginManager has various factories for Input and InputCollection.
+
+* TODO: check code for complex uses cases
+* TODO: write tests
+* TODO: backport FileInput
+* TODO: check architecture, if we can optimize some things or if some very important features are missing.
+
+## Filters (WIP)
+
+* All filters are now Callable (they implement __invoke()) method.
+* Various options now are underscore_separated, like other part of framework.
+* Some filters were rewritten to reduce code and improve performance.
+
+* TODO: rewrite some complex filters like Inflector.
+* TODO: more integration with plugin managers.
+
+## Validators (WIP)
+
+## Hydrators (WIP)
