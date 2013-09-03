@@ -36,6 +36,7 @@ InputFilterResult is serializable and also implement PHP 5.4 JsonSerializable in
 * TODO: check code for complex uses cases
 * TODO: write tests
 * TODO: backport FileInput
+* TODO: add a "FallbackValue" filter to replace the fallback feature that was (wrongly) in Input class.
 * TODO: check architecture, if we can optimize some things or if some very important features are missing.
 
 ## Filters (WIP)
