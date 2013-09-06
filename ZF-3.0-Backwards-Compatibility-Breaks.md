@@ -47,6 +47,7 @@ InputFilterResult is serializable and also implement PHP 5.4 JsonSerializable in
 * Tar and Gz filters: the method "setMode"/"getMode" were renamed "setCompressionMode"/"getCompressionMode" for clarity.
 * Rename filter has been removed in favour of the more featured "RenameUpload" filter.
 * StripTags filter: setTagsAllowed has been renamed to setAllowedTags. setAttributesAllowed has been renamed to setAllowedAttributes.
+* Encrypt/decrypt filters no longer compress/decompress. You should add another filter for that.
 
 * TODO: rewrite some complex filters like Inflector.
 * TODO: more integration with plugin managers.
