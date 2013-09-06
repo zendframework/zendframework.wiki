@@ -54,6 +54,7 @@ InputFilterResult is serializable and also implement PHP 5.4 JsonSerializable in
 * All options now follow the ZF2 convention and are underscore_separated (so "messageTemplates" become "message_templates").
 * Validators no longer have a "isValid" method. Instead, you must call "validate" method on each validator, that returns a ValidationResult object. This object is serializable, translatable, and offers a "isValid" method.
 * Validators no longer offer an option to set the minimum length of messages. This should be handled by a view helper.
+* DateStep validator no longer extends Date validator.
 
 ## Hydrators (WIP)
 
