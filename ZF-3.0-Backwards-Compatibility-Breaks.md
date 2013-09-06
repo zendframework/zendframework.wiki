@@ -44,6 +44,7 @@ InputFilterResult is serializable and also implement PHP 5.4 JsonSerializable in
 * All filters are now Callable (they implement __invoke()) method.
 * Various options now are underscore_separated, like other part of framework.
 * Some filters were rewritten to reduce code and improve performance.
+* Tar and Gz filters: the method "setMode"/"getMode" were renamed "setCompressionMode"/"getCompressionMode" for clarity.
 
 * TODO: rewrite some complex filters like Inflector.
 * TODO: more integration with plugin managers.
