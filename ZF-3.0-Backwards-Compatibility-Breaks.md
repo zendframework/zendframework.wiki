@@ -69,4 +69,7 @@ InputFilterResult is serializable and also implement PHP 5.4 JsonSerializable in
 
 ## Event manager (WIP)
 
+* propagationIsStopped method has been renamed to isPropagationStopped.
+* StaticEventManager has been removed.
+
 ## Module manager (WIP)
