@@ -71,5 +71,7 @@ InputFilterResult is serializable and also implement PHP 5.4 JsonSerializable in
 
 * propagationIsStopped method has been renamed to isPropagationStopped.
 * StaticEventManager has been removed.
+* You cannot any longer emulate triggerUntil with trigger method. Use triggerUntil only if you need a callback.
+* "attach" method no longer accepts a ListenerAggregateInterface. Use the attachAggregate method instead.
 
 ## Module manager (WIP)
