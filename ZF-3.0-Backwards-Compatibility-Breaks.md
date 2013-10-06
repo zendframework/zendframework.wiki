@@ -60,6 +60,7 @@ InputFilterResult is serializable and also implement PHP 5.4 JsonSerializable in
 * Validators no longer have a "isValid" method. Instead, you must call "validate" method on each validator, that returns a ValidationResult object. This object is serializable, translatable, and offers a "isValid" method.
 * Validators no longer offer an option to set the minimum length of messages. This should be handled by a view helper.
 * DateStep validator no longer extends Date validator.
+* CreditCard validation: option "type" has been renamed to "allowed_types" to better reflect what it does
 
 ## Hydrators (WIP)
 
