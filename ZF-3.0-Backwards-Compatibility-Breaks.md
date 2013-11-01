@@ -9,7 +9,7 @@ This page should be used for listing all of the known backwards compatibility br
 
 ```php
 $inputCollection = new InputCollection();
-$validationGroup = new ArrayFilterIterator($inputCollection, array('field1', 'field2');
+$validationGroup = new ArrayFilterIterator($inputCollection, array('field1', 'field2'));
 $inputCollection->setValidationGroupFilter($validationGroup);
 ```
 
