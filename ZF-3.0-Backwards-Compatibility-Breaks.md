@@ -80,4 +80,4 @@ InputFilterResult is serializable and also implement PHP 5.4 JsonSerializable in
 ## RBAC
 
 * Rbac and Role no longer implements RecursiveIterator. Instead, RoleInterface implements the simpler and much more efficient IteratorAggregate interface. But it's only internal changes, should not affect anyone. As a side effect, the AbstractIterator class no longer exists.
-* AbstractRole no longer accept a string for the "addRole" method: you must give a RoleInterface (previously, it created a Role object automatically if role was a string, but it introduced a curious thing where the abstract class created a children object). However, adding role using a string directly in the Rbac container is still supported. So this chnage is pretty minor.
+* AbstractRole no longer accept a string for the "addRole" method: you must give a RoleInterface (previously, it created a Role object automatically if role was a string, but it introduced a curious thing where the abstract class created a children object). However, adding role using a string directly in the Rbac container is still supported. So this change is pretty minor.
