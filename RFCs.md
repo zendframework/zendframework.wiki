@@ -1,11 +1,19 @@
 # RFCs
 
-## Under Discussion
+The following list of Requests For Comments is not comprehensive.
 
-[Move To Github Issues And Wiki](RFC-Move-To-Github-Issues-And-Wiki)
+### Under Discussion
 
-[OpenStack service](https://github.com/zendframework/zf2/wiki/RFC---ZendService_OpenStack)
+[[OpenStack service|RFC---ZendService_OpenStack]]
 
-## Old RFCs
+### Implemented
 
-[[CLI|RFC---CLI]]
+[[[ZF2] CLI|RFC---CLI]]
+
+### Accepted
+
+[[Move To Github Issues And Wiki|RFC-Move-To-Github-Issues-And-Wiki]]
+
+### Proposed
+
+### Declined
