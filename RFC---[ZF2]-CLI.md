@@ -1,4 +1,5 @@
 By: [Robert Basic](http://github.com/robertbasic)
+
 *Imported from old Confluence wiki*
 
 This RFC is dealing with the CLI components of the Zend Framework 2 and should discuss:
