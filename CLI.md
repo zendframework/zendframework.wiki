@@ -68,12 +68,15 @@ If possible to make it similar to one of the HTTP routers, need to ask DASPRiD a
 It **should** be possible to define a help message on any “level” of commands. For example, if we have the following commands:
 
 `zf2.php module fetch http://some-module-uri/`
+
 `zf2.php module update http://some-module-uri/`
 
 we should be able to call help on both _fetch_ and _update_, **and** on _module_ too:
 
 `zf2.php module fetch --help`
+
 `zf2.php module update --help`
+
 `zf2.php module --help`
 
 If the help message is not defined in any of these cases from the above example, it would either print out a usage message, similar to the _getUsageMessage_ in Zend\Console\Getopt, or just simply a “No help found for %s” message. A possible way to define help messages is to output the docblock of the controller/action.
