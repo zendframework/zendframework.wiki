@@ -4,7 +4,7 @@ The following list of Requests For Comments is not comprehensive.
 
 ### Under Discussion
 
-[[RFC---ZendService_OpenStack]]
+[[RFC ZendService_OpenStack]]
 
 ### Implemented
 
