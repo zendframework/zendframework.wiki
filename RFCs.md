@@ -1,6 +1,6 @@
 # RFCs
 
-The following list of Requests For Comments is not comprehensive.
+The following list of Requests For Comments is under work and by no means comprehensive.
 
 ### Under Discussion
 
