@@ -1,6 +1,8 @@
-*Imported from old Confluence wiki*
+Author                                        | Status      | Version | Notes
+--------------------------------------------- | ----------- | ------- | -------
+[Robert Basic](http://github.com/robertbasic) | Implemented | 2.0     | Imported from old Confluence wiki
 
-By: [Robert Basic](http://github.com/robertbasic)
+***
 
 This RFC is dealing with the CLI components of the Zend Framework 2 and should discuss:
 
@@ -91,7 +93,7 @@ We **should** consider and discuss the possibility of making it possible to acce
 
 ##### Various links
 
-(1) *broken link*
+(1) ~~broken link~~
 
 (2)[http://zend-framework-community.634137.n4.nabble.com/A-ZF2-Cli-module-td3865659.html](http://zend-framework-community.634137.n4.nabble.com/A-ZF2-Cli-module-td3865659.html)
 
@@ -101,7 +103,7 @@ We **should** consider and discuss the possibility of making it possible to acce
 
 (5) [http://zend-framework-community.634137.n4.nabble.com/Improving-Zend-Console-td3934296.html](http://zend-framework-community.634137.n4.nabble.com/Improving-Zend-Console-td3934296.html)
 
-(6) *broken link*
+(6) ~~broken link~~
 
 (7) [https://github.com/zendframework/zf2/tree/master/library/Zend/Tool/Framework/Client/Console/ResponseDecorator](https://github.com/zendframework/zf2/tree/master/library/Zend/Tool/Framework/Client/Console/ResponseDecorator)
 
