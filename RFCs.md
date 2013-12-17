@@ -6,6 +6,6 @@
 
 [OpenStack service](https://github.com/zendframework/zf2/wiki/RFC---ZendService_OpenStack)
 
-## Old RFC's
+## Old RFCs
 
 [[CLI|RFC---CLI]]
