@@ -8,4 +8,4 @@
 
 ## Old RFC's
 
-[[CLI|RFCs---CLI]]
+[[CLI|RFC---CLI]]
