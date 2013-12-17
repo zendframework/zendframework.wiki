@@ -9,6 +9,7 @@ The following list of Requests For Comments is not comprehensive.
 ### Implemented
 
 [[RFC ZF2 CLI]]
+[[RFC ZF2 Forms]]
 
 ### Accepted
 
