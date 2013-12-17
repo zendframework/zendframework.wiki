@@ -8,7 +8,7 @@ The following list of Requests For Comments is not comprehensive.
 
 ### Implemented
 
-[[[ZF2] CLI|RFC---CLI]]
+[[CLI (zf2)|RFC CLI (zf2)]]
 
 ### Accepted
 
