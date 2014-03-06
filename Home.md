@@ -1,4 +1,4 @@
-# Welcome to the zf2 wiki!
+# ZF2 Contributor Wiki
 
 ## Sections
-[[RFCs]]
+[[Maintainers Guide]]
