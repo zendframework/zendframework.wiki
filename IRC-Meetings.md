@@ -5,14 +5,6 @@ ZF2 meetings happen every Wednesday at 20:00 UTC (NOTE: new time as of
 2012-04-18) on Freenode IRC in the \#zf2-meeting channel.
 
 #### Current time in UTC
-+--------------------------------------------------------------------------+
-| Time since Event started in                                              |
-| UTC                                                                      |
-|   ----- --- ---- --- ----- --- -----                                     |
-|   643   :   21   :   25    :   13                                        |
-|   Day       Hr       Min       Sec                                       |
-|   ----- --- ---- --- ----- --- -----                                     |
-+--------------------------------------------------------------------------+
 
 Unsure when 20:00 UTC is? Use the world clock:
 [http://www.timeanddate.com/worldclock/city.html?n=1440](http://www.timeanddate.com/worldclock/city.html?n=1440)
