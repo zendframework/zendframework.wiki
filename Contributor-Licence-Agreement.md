@@ -1,4 +1,4 @@
-# Submitting a CLA
+## Submitting a CLA
 
 To submit code, patches, and proposals to Zend Framework, contributors must
 agree to the [New BSD License](http://framework.zend.com/license) and also
@@ -57,7 +57,7 @@ you have not received confirmation of receipt within 7 business days, then
 please check the fax phone number, email [cla@zend.com](mailto:cla@zend.com)
 directly, or resend by fax, depending on the circumstances.
 
-# CLA FAQ
+## CLA FAQ
 
 ### What does Contributor License Agreement (CLA) actually mean?
 
