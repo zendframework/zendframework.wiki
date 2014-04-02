@@ -7,7 +7,7 @@ ZF2 meetings happen every Wednesday at 20:00 UTC (NOTE: new time as of
 #### Current time in UTC
 
 Unsure when 20:00 UTC is? Use the world clock:
-[http://www.timeanddate.com/worldclock/city.html?n=1440](http://www.timeanddate.com/worldclock/city.html?n=1440)
+[http://www.timeanddate.com/worldclock/city.html?n=1440](World Clock)
 
 Additionally, you can download a recurring calendar entry for this to
 import into your calendar:
