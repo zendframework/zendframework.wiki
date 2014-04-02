@@ -41,11 +41,11 @@ Your Vote
 
 Yes
 
-![](/wiki/download/resources/com.nearinfinity.confluence.survey-plugin:vote/gray-yes.gif)
+![](http://framework.zend.com/wiki/download/resources/com.nearinfinity.confluence.survey-plugin:vote/gray-yes.gif)
 
 No
 
-![](/wiki/download/resources/com.nearinfinity.confluence.survey-plugin:vote/gray-yes.gif)
+![](http://framework.zend.com/wiki/download/resources/com.nearinfinity.confluence.survey-plugin:vote/gray-yes.gif)
 
 Note that the "visibleVoters" option is on a following line; this is so
 the macro knows it is not part of the title. Also, make sure that you
