@@ -12,7 +12,7 @@ Unsure when 20:00 UTC is? Use the world clock:
 Additionally, you can download a recurring calendar entry for this to
 import into your calendar:
 
--   .\*ics
+-   .\[http://framework.zend.com/wiki/download/attachments/43745344/zf2-meeting.ics](*ics)
 
 Agendas
 -------
