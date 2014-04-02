@@ -33,15 +33,11 @@ mailing list discussions, blog posts, etc.
 
 \<agenda item\> - Should we discuss this? ([Log In](/wiki/login.action?os_destination=/display/ZFDEV2/IRC+Meetings) to vote.)
 
-| Tables        | Are           | Cool  |
-| ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
-
-| Choices                  | Your Vote                  |
-| Yes                      | Check                      |
-| No                       |                            | 
+| Choices       | Your Vote     |
+| ------------- |:-------------:|
+| Yes           |               |
+| No            |               |
+ 
 
 
 Note that the "visibleVoters" option is on a following line; this is so
