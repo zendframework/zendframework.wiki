@@ -31,7 +31,8 @@ This is a sample agenda item
 This is information describing the item, potentially including links to
 mailing list discussions, blog posts, etc.
 
-|\<agenda item\> - Should we discuss this? ([Log In](/wiki/login.action?os_destination=/display/ZFDEV2/IRC+Meetings) to vote.)|
+\<agenda item\> - Should we discuss this? ([Log In](/wiki/login.action?os_destination=/display/ZFDEV2/IRC+Meetings) to vote.)
+
 | Choices       | Your Vote     |
 | ------------- |:-------------:|
 | Yes           |               |
