@@ -1,6 +1,3 @@
-Component Maintainers for ZF 2.0
-================================
-
 Your Framework Needs YOU!
 -------------------------
 
