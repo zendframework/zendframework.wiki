@@ -11,9 +11,7 @@ work.
 
 We welcome reports of issues or feature requests in our [issue
 tracker](http://framework.zend.com/issues), and we welcome participation and
-questions on the [mailing lists](http://framework.zend.com/wiki/display/ZFDEV/
-Contributing+to+Zend+Framework#ContributingtoZendFramework-
-Subscribetotheappropriatemailinglists). You can also publish articles and code
+questions on the [mailing lists](http://zend-framework-community.634137.n4.nabble.com/). You can also publish articles and code
 on [DevZone](http://devzone.zend.com) or on your own blog or website, but
 anything that constitutes intellectual property cannot be included in Zend
 Framework unless it is contributed under the terms of the CLA.
