@@ -34,10 +34,8 @@ mailing list discussions, blog posts, etc.
 \<agenda item\> - Should we discuss this? ([Log In](/wiki/login.action?os_destination=/display/ZFDEV2/IRC+Meetings) to vote.)
 
 
-| Choices                  | Your Vote                  | 
-| -------------------------|:--------------------------:|
-| Yes                      | Check                      | 
-| -------------------------|:--------------------------:|
+| Choices                  | Your Vote                  |
+| Yes                      | Check                      |
 | No                       |                            | 
 
 
