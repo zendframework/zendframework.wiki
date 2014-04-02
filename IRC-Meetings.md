@@ -32,12 +32,13 @@ This is information describing the item, potentially including links to
 mailing list discussions, blog posts, etc.
 
 |\<agenda item\> - Should we discuss this? ([Log In](/wiki/login.action?os_destination=/display/ZFDEV2/IRC+Meetings) to vote.)|
+
 | ----------------------------------------------------- |
 | Choices                  | Your Vote                  | 
 | -------------------------|:--------------------------:|
-| Yes                      | ![](http://framework.zend.com/wiki/download/resources/com.nearinfinity.confluence.survey-plugin:vote/gray-yes.gif)                  | 
+| Yes                      | Check                      | 
 | -------------------------|:--------------------------:|
-| No                       | ![](http://framework.zend.com/wiki/download/resources/com.nearinfinity.confluence.survey-plugin:vote/gray-no.gif)                  | 
+| No                       |                            | 
 
 
 Note that the "visibleVoters" option is on a following line; this is so
