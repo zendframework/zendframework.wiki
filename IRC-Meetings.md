@@ -32,26 +32,13 @@ This is information describing the item, potentially including links to
 mailing list discussions, blog posts, etc.
 
 |\<agenda item\> - Should we discuss this? ([Log In](/wiki/login.action?os_destination=/display/ZFDEV2/IRC+Meetings) to vote.)|
-|-----------------------------------------------------|
-| Tables        | Are           | Cool  |
-| ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+| ----------------------------------------------------- |
+| Choices                  | Your Vote                  | 
+| -------------------------|:--------------------------:|
+| Yes                      | ![](http://framework.zend.com/wiki/download/resources/com.nearinfinity.confluence.survey-plugin:vote/gray-yes.gif)                  | 
+| -------------------------|:--------------------------:|
+| No                       | ![](http://framework.zend.com/wiki/download/resources/com.nearinfinity.confluence.survey-plugin:vote/gray-no.gif)                  | 
 
-
-
-Choices
-
-Your Vote
-
-Yes
-
-![](http://framework.zend.com/wiki/download/resources/com.nearinfinity.confluence.survey-plugin:vote/gray-yes.gif)
-
-No
-
-![](http://framework.zend.com/wiki/download/resources/com.nearinfinity.confluence.survey-plugin:vote/gray-yes.gif)
 
 Note that the "visibleVoters" option is on a following line; this is so
 the macro knows it is not part of the title. Also, make sure that you
