@@ -2,5 +2,3 @@
 
 ## Sections
 [[Maintainers Guide]]
-
-[[Contributor Licence Agreement]]
