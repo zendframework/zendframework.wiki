@@ -1,7 +1,7 @@
-BC Breaks
+* BC Breaks
 
-Coding Standards
+* Coding Standards
 
-PR queue management
+* PR queue management
 
-Zend DI QuickStart
+* Zend DI QuickStart
