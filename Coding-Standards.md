@@ -37,10 +37,10 @@ This document attempts to follow [RFC 2119|http://www.ietf.org/rfc/rfc2119.txt]'
 
 ### General 
 
-For files that contain only PHP code, the closing tag ({{?>}}) *MUST NOT* be used. It is not required by PHP, and omitting it prevents the accidental injection of trailing white space into the response. 
+For files that contain only PHP code, the closing tag (`?>`) *MUST NOT* be used. It is not required by PHP, and omitting it prevents the accidental injection of trailing white space into the response. 
 
  
-Inclusion of arbitrary binary data as permitted by {{\__HALT_COMPILER()}} *MUST NOT* be used in PHP files in the Zend Framework project or files derived from them. Use of this feature is only permitted for some installation scripts. 
+Inclusion of arbitrary binary data as permitted by `\__HALT_COMPILER()` *MUST NOT* be used in PHP files in the Zend Framework project or files derived from them. Use of this feature is only permitted for some installation scripts. 
 
 
 ### Indentation 
@@ -53,9 +53,9 @@ The target line length is 80 characters. That is to say, Zend Framework develope
 
 ### Line Termination 
 
-Line termination follows the Unix text file convention. Lines *MUST* end with a single linefeed ({{LF}}) character. Linefeed characters are represented as ordinal 10, or hexadecimal {{0x0A}}. 
+Line termination follows the Unix text file convention. Lines *MUST* end with a single linefeed (`LF`) character. Linefeed characters are represented as ordinal 10, or hexadecimal `0x0A`. 
 
-> Do not use carriage returns ({{CR}}) as is the convention in Apple OS's ({{0x0D}}) or the carriage return - linefeed combination ({{CRLF}}) as is standard for the Windows OS ({{0x0D}}, {{0x0A}}). 
+> Do not use carriage returns (`CR`) as is the convention in Apple OS's (`0x0D`) or the carriage return - linefeed combination (`CRLF`) as is standard for the Windows OS (`0x0D`, `0x0A`). 
 
 
 There is one exception to this rule: the last line of a file *MUST NOT* end in a linefeed. 
@@ -73,7 +73,7 @@ The root directory of a library contains a directory named after the top-level n
 
 ### Namespaces 
 
-Namespaces *MUST* contain only alphanumeric characters, the underscore, and, of course, the namespace separator ({{\\}}). 
+Namespaces *MUST* contain only alphanumeric characters, the underscore, and, of course, the namespace separator (`\\`). 
 
 Namespaces *SHOULD* be MixedCase, and acronyms used in namespaces *SHOULD* as well. As examples: 
 
@@ -89,12 +89,12 @@ Code deployed alongside Zend Framework libraries but which is not part of the Ze
 When aliasing within ZF library code, the aliases *SHOULD* typically follow these patterns: 
 
 * If aliasing a namespace, use the final segment of the namespace; this can be accomplished by simply omitting the "as" portion of the alias: 
-```
+```php
 use Zend\Filter; // Alias is then "Filter" 
 use Zend\Form\Element; // Alias is "Element" 
 ``` 
 * If aliasing a class, either use the class name (no "as" clause), or suffix the class with the subcomponent namespace preceding it: 
-```
+```php
 use Zend\Controller\Action\HelperBroker; // aliased as "HelperBroker" 
 use Zend\Filter\Int as IntFilter; // using suffix 
 ``` 
@@ -115,7 +115,7 @@ Abstract classes follow the same conventions as classes, with one additional rul
 
 Abstract classes *SHOULD* be in the same namespace as concrete implementations. The following would be considered invalid usage: 
 
-``` 
+```php 
 namespace Zend\Log; 
 
 abstract class AbstractWriter implements Writer 
@@ -133,7 +133,7 @@ class StreamWriter extends AbstractWriter
 
 While the next example displays proper usage: 
 
-```
+```php
 namespace Zend\Log\Writer; 
 
 use Zend\Log\Writer; 
@@ -149,7 +149,7 @@ class StreamWriter extends AbstractWriter
 
 The "Abstract" prefix *MAY* be omitted from the class name in the case of abstract classes that implement only static functionality, such as factories. As an example, the following is valid usage: 
 
-```
+```php
 namespace Zend\Uri; 
 
 abstract class UriFactory 
@@ -167,7 +167,7 @@ Interfaces follow the same conventions as classes, with two additional rules: in
 
 Interfaces *MUST* be in the same namespace as concrete implementations. 
 
-```
+```php
 namespace Zend\Log\Writer; 
 
 interface class WriterInterface 
@@ -181,7 +181,7 @@ All other PHP files *MUST* only use alphanumeric characters, underscores, and th
 
 Any file that contains PHP code *SHOULD* end with the extension ".php", with the notable exception of view scripts. The following examples show acceptable filenames for Zend Framework classes: 
 
-``` 
+```php 
 Zend/Db.php 
 
 Zend/Controller/Front.php 
@@ -201,7 +201,7 @@ Verbosity is encouraged. Function names should be as verbose as is practical to 
 
 These are examples of acceptable names for functions: 
 
-```
+```php
 filterInput() 
 
 getElementById() 
@@ -219,7 +219,7 @@ Functions in the global scope (a.k.a "floating functions") *MAY* be used, but ar
 
 Variable names *MUST* contain only alphanumeric characters. Underscores are not permitted. Numbers are permitted in variable names but are discouraged in most cases. 
 
-For variables that are declared with {{private}} or {{protected}} visibility, the first character of the variable name *MAY* be a single underscore. This is the only acceptable application of an underscore in a variable name, and is discouraged (as it makes refactoring to public visibility more difficult). Member variables declared with {{public}} visibility *SHOULD NOT* start with an underscore. 
+For variables that are declared with `private` or `protected` visibility, the first character of the variable name *MAY* be a single underscore. This is the only acceptable application of an underscore in a variable name, and is discouraged (as it makes refactoring to public visibility more difficult). Member variables declared with `public` visibility *SHOULD NOT* start with an underscore. 
 
 As with function names, variable names *MUST* always start with a lowercase letter and follow the "camelCaps" capitalization convention. 
 
@@ -231,7 +231,7 @@ Constant names *MAY* contain both alphanumeric characters and underscores.
 
 All letters used in a constant name *MUST* be capitalized, while all words in a constant name *MUST* be separated by underscore characters. 
 
-For example, {{EMBED_SUPPRESS_EMBED_EXCEPTION}} is permitted but {{EMBED_SUPPRESSEMBEDEXCEPTION}} is not. 
+For example, `EMBED_SUPPRESS_EMBED_EXCEPTION` is permitted but `EMBED_SUPPRESSEMBEDEXCEPTION` is not. 
 
 Constants *MUST* be defined as class members with the "const" modifier. Constants *MAY* be defined in the global scope or within namespaces. 
 
@@ -241,13 +241,13 @@ Constants *MUST* be defined as class members with the "const" modifier. Constant
 
 PHP code *MUST* always be delimited by the full-form, standard PHP tags: 
 
-```
+```php
 <?php 
 
 ?> 
 ``` 
 
-The closing PHP tag ({{?>}}) *MUST* be omitted if no markup or code follows it. 
+The closing PHP tag (`?>`) *MUST* be omitted if no markup or code follows it. 
 
 Short tags *MUST NOT* be used within Zend Framework library code, but *MAY* be used within view scripts. 
 
@@ -257,7 +257,7 @@ Short tags *MUST NOT* be used within Zend Framework library code, but *MAY* be u
 
 When a string is literal (contains no variable substitutions), the apostrophe or "single quote" *SHOULD* be used to demarcate the string: 
 
-```
+```php
 $a = 'Example String'; 
 ``` 
 
@@ -265,9 +265,9 @@ $a = 'Example String';
 
 When a literal string itself contains apostrophes, you *MAY* demarcate the string with quotation marks or "double quotes". This is especially useful for SQL statements: 
 
-```
-$sql = "SELECT {{id}}, {{name}} from {{people}} " 
-. "WHERE {{name}}='Fred' OR {{name}}='Susan'"; 
+```php
+$sql = "SELECT `id`, `name` from `people` " 
+. "WHERE `name`='Fred' OR `name`='Susan'"; 
 ``` 
 
 This syntax is preferred over escaping apostrophes as it is much easier to read. 
@@ -276,7 +276,7 @@ This syntax is preferred over escaping apostrophes as it is much easier to read.
 
 Variable substitution *SHOULD* use either of the folowing forms: 
 
-```
+```php
 $greeting = "Hello $name, welcome back!"; 
 
 $greeting = "Hello {$name}, welcome back!"; 
@@ -284,7 +284,7 @@ $greeting = "Hello {$name}, welcome back!";
 
 For consistency, this form *SHOULD NOT* be used: 
 
-```
+```php
 $greeting = "Hello ${name}, welcome back!"; 
 ``` 
 
@@ -292,16 +292,16 @@ $greeting = "Hello ${name}, welcome back!";
 
 Strings *MUST* be concatenated using the "." operator. A space *MUST* always be added before and after the "." operator to improve readability: 
 
-```
+```php
 $company = 'Zend' . ' ' . 'Technologies'; 
 ``` 
 
 When concatenating strings with the "." operator, one *SHOULD* break the statement into multiple lines to improve readability. In these cases, each successive line SHOULD be padded with white space such that the "." operator is aligned under the "=" operator: 
 
-```
-$sql = "SELECT {{id}}, {{name}} FROM {{people}} " 
-. "WHERE {{name}} = 'Susan' " 
-. "ORDER BY {{name}} ASC "; 
+```php
+$sql = "SELECT `id`, `name` FROM `people` " 
+. "WHERE `name` = 'Susan' " 
+. "ORDER BY `name` ASC "; 
 ``` 
 
 #### Class Names In Strings 
@@ -312,15 +312,15 @@ When referencing a class name in a string, the fully qualified class name *MUST*
 
 #### Numerically Indexed Arrays 
 
-When declaring indexed arrays with the {{array}} function, a trailing space *MUST* be added after each comma delimiter to improve readability: 
+When declaring indexed arrays with the `array` function, a trailing space *MUST* be added after each comma delimiter to improve readability: 
 
-```
+```php
 $sampleArray = array(1, 2, 3, 'Zend', 'Studio'); 
 ``` 
 
-It is permitted to declare multi-line indexed arrays using the {{array}} construct. In this case, each successive line *MUST* be padded with spaces such that the beginning of each line is aligned with the initial element of the array: 
+It is permitted to declare multi-line indexed arrays using the `array` construct. In this case, each successive line *MUST* be padded with spaces such that the beginning of each line is aligned with the initial element of the array: 
 
-```
+```php
 $sampleArray = array(1, 2, 3, 'Zend', 'Studio', 
 $a, $b, $c, 
 56.44, $d, 500); 
@@ -328,7 +328,7 @@ $a, $b, $c,
 
 Alternately, the initial array item *MAY* begin on the following line. If so, it *MUST* be padded at one indentation level greater than the line containing the array declaration, and all successive lines *MUST* have the same indentation; the closing paren *MUST* be on a line by itself at the same indentation level as the line containing the array declaration: 
 
-```
+```php
 $sampleArray = array( 
 1, 2, 3, 'Zend', 'Studio', 
 $a, $b, $c, 
@@ -340,16 +340,16 @@ When using this latter declaration, you *SHOULD* use a trailing comma for the la
 
 #### Associative Arrays 
 
-When declaring associative arrays with the {{array}} construct, one *SHOULD* break the statement into multiple lines. In this case, each successive line *MUST* be padded with white space such that both the keys and the values are aligned: 
+When declaring associative arrays with the `array` construct, one *SHOULD* break the statement into multiple lines. In this case, each successive line *MUST* be padded with white space such that both the keys and the values are aligned: 
 
-```
+```php
 $sampleArray = array('firstKey' => 'firstValue', 
 'secondKey' => 'secondValue'); 
 ``` 
 
 Alternately, the initial array item *MAY* begin on the following line. If so, it MUST be padded at one indentation level greater than the line containing the array declaration, and all successive lines *MUST* have the same indentation; the closing paren *MUST* be on a line by itself at the same indentation level as the line containing the array declaration. For readability, the various "=>" assignment operators *SHOULD* be padded such that they align. 
 
-```
+```php
 $sampleArray = array( 
 'firstKey' => 'firstValue', 
 'secondKey' => 'secondValue', 
@@ -370,7 +370,7 @@ Namespace declarations done according to the above *MUST NOT* have any indentati
 
 In the case that multiple namespace declarations _must_ be placed in the same file, such declarations *MUST* utilize blocks and not single-line declarations. The opening brace *MUST* be placed on the following line at the same level of indentation, and all code within the block *MUST* receive an extra level of indentation. For example, the following is invalid: 
 
-```
+```php
 namespace Foo; 
 
 // some code... 
@@ -382,7 +382,7 @@ namespace Bar;
 
 But the following is correct: 
 
-```
+```php
 namespace Foo 
 { 
 // some code ... 
@@ -396,7 +396,7 @@ namespace Bar
 
 #### Import Statements 
 
-All explicit dependencies used by a class *MUST* be imported. These include classes and interfaces used in method typehints and explicit {{instanceof}} type checks, classes directly instantiated, etc. Exceptions include: 
+All explicit dependencies used by a class *MUST* be imported. These include classes and interfaces used in method typehints and explicit `instanceof` type checks, classes directly instantiated, etc. Exceptions include: 
 
 * Code within the current namespace or subnamespaces of the current namespace 
 * Class names that are dynamically resolved (e.g., from a plugin broker) 
@@ -405,7 +405,7 @@ There MUST be one use keyword per declaration.
 
 There MUST be one blank line after the use block. 
 
-```
+```php
 use Zend\Log\Logger; 
 use Zend\Event\Eventmanager as Events; 
 use Zend\View\PhpRenderer as View; 
@@ -431,7 +431,7 @@ Placing additional code in class files *MAY* be done, but is discouraged. In suc
 
 The following is an example of an acceptable class declaration: 
 
-```
+```php
 /** 
 * Documentation Block Here 
 */ 
@@ -444,15 +444,15 @@ class SampleClass
 
 Classes that extend other classes or which implement interfaces *SHOULD* declare their dependencies on the same line when possible. 
 
-```
+```php
 class SampleClass extends AbstractFoo implements Bar 
 { 
 } 
 ``` 
 
-If as a result of such declarations, the line length exceeds the maximum line length, break the line after {{implements}} keywords, and pad those lines by one indentation level. 
+If as a result of such declarations, the line length exceeds the maximum line length, break the line after `implements` keywords, and pad those lines by one indentation level. 
 
-```
+```php
 class SampleClass extends AbstractFoo implements 
 Bar 
 { 
@@ -463,7 +463,7 @@ If the class implements multiple interfaces and the declaration exceeds the
 maximum line length, break after each comma separating the interfaces, and 
 indent the interface names such that they align. 
 
-```
+```php
 class SampleClass implements 
 BarInterface, 
 BazInterface 
@@ -477,8 +477,8 @@ Member variables *MUST* be named according to Zend Framework's variable naming c
 
 Any variables declared in a class *MUST* be listed at the top of the class, above the declaration of any methods. 
 
-The {{var}} construct *MUST NOT* be used. Member variables *MUST* declare their visibility by using one of the {{private}}, {{protected}}, or {{public}} visibility modifiers. Giving access to member variables directly by declaring them as public *MAY* be done, but is discouraged in favor of accessor methods ({{set}} & 
-{{get}}). 
+The `var` construct *MUST NOT* be used. Member variables *MUST* declare their visibility by using one of the `private`, `protected`, or `public` visibility modifiers. Giving access to member variables directly by declaring them as public *MAY* be done, but is discouraged in favor of accessor methods (`set` & 
+`get`). 
 
 ### Exceptions 
 
@@ -490,7 +490,7 @@ Subcomponents *MAY* define their own Exception marker interface and concrete imp
 
 As an example: 
 
-```
+```php
 /** 
 * Component exceptions 
 */ 
@@ -542,7 +542,7 @@ class DomainException extends \DomainException implements ExceptionInterface
 
 Concrete exceptions *SHOULD NOT* be imported; instead, either use exception classes within your namespace, or import the Exception namespace you will use. 
 
-```
+```php
 namespace Zend\Foo; 
 
 class Bar 
@@ -572,12 +572,12 @@ throw new Exception\RuntimeException();
 
 When throwing an exception, you *SHOULD* provide a useful exception message. Such messages *SHOULD* indicate the root cause of an issue, and provide meaningful diagnostics. As an example, you may want to include the following information: 
 
-* The method throwing the exception ({{\__METHOD_\_}}) 
+* The method throwing the exception (`\__METHOD_\_`) 
 * Any parameters that were involved in calculations that led to the exception (often class names or variable types will be sufficient) 
 
-We recommend using {{sprintf()}} to format your exception messages. 
+We recommend using `sprintf()` to format your exception messages. 
 
-```
+```php
 throw new Exception\InvalidArgumentException(sprintf( 
 '%s expects a string argument; received "%s"', 
 __METHOD__, 
@@ -592,7 +592,7 @@ __METHOD__,
 
 Functions *MUST* be named according to Zend Framework's function naming conventions. 
 
-Methods inside classes *MUST* always declare their visibility by using one of the {{private}}, {{protected}}, or {{public}} visibility modifiers. 
+Methods inside classes *MUST* always declare their visibility by using one of the `private`, `protected`, or `public` visibility modifiers. 
 
 As with classes, the brace *MUST* always be written on the line underneath the function name. Space *MUST NOT* be inserted between the function name and the opening parenthesis for the arguments. 
 
@@ -600,7 +600,7 @@ Functions *SHOULD NOT* be declared in the global scope.
 
 The following is an example of an acceptable function declaration in a class: 
 
-```
+```php
 /** 
 * Documentation Block Here 
 */ 
@@ -619,7 +619,7 @@ public function bar()
 
 In cases where the argument list exceeds the maximum line length, you *MAY* introduce line breaks. Additional arguments to the function or method *MUST* be indented one additional level beyond the function or method declaration. A line break *MUST* occur before the closing argument paren, which *MUST* be placed on the same line as the opening brace of the function or method with one space separating the two, and at the same indentation level as the function or method declaration. The following is an example of one such situation: 
 
-```
+```php
 /** 
 * Documentation Block Here 
 */ 
@@ -641,7 +641,7 @@ $arg4, $arg5, $arg6
 Pass-by-reference is the only parameter passing mechanism permitted in a method declaration. 
 {note} 
 
-```
+```php
 /** 
 * Documentation Block Here 
 */ 
@@ -659,7 +659,7 @@ Call-time pass-by-reference *MUST NOT* be used.
 
 The return value *MUST NOT* be enclosed in parentheses. This can hinder readability, in addition to breaking code if a method is later changed to return by reference. 
 
-```
+```php
 /** 
 * Documentation Block Here 
 */ 
@@ -695,7 +695,7 @@ Closure definitions generally follow the same rules as for functions and methods
 
 The primary difference is that closures *MUST* retain the initial brace on the same line in which they are defined (not the following line). Code *MUST* be indented one additional level. 
 
-```
+```php
 /** 
 * Opening brace: 
 */ 
@@ -737,15 +737,15 @@ return strtolower($x);
 
 Function arguments *MUST* be separated by a single trailing space after the comma delimiter. The following is an example of an acceptable invocation of a function that takes three arguments: 
 
-```
+```php
 threeArguments(1, 2, 3); 
 ``` 
 
 Call-time pass-by-reference *MUST NOT* be used. See the function declarations section for the proper way to pass function arguments by-reference. 
 
-In passing arrays as arguments to a function, the function call *MAY* include the {{array}} declaration and *MAY* be split into multiple lines to improve readability. In such cases, the normal guidelines for writing arrays still apply: 
+In passing arrays as arguments to a function, the function call *MAY* include the `array` declaration and *MAY* be split into multiple lines to improve readability. In such cases, the normal guidelines for writing arrays still apply: 
 
-```
+```php
 threeArguments(array(1, 2, 3), 2, 3); 
 
 threeArguments(array(1, 2, 3, 'Zend', 'Studio', 
@@ -763,13 +763,13 @@ $a, $b, $c,
 
 #### If/Else/Elseif 
 
-Control statements based on the {{if}} and {{elseif}} constructs *MUST* have a single space before the opening parenthesis of the conditional and a single space after the closing parenthesis. 
+Control statements based on the `if` and `elseif` constructs *MUST* have a single space before the opening parenthesis of the conditional and a single space after the closing parenthesis. 
 
 Within the conditional statements between the parentheses, operators *MUST* be separated by spaces for readability. Inner parentheses *SHOULD* be used to improve logical grouping for larger conditional expressions. 
 
 The opening brace *MUST* be written on the same line as the conditional statement if the conditional statement does not contain a line feed. The closing brace *MUST* be written on its own line. Any content within the braces MUST be indented using four spaces. 
 
-```
+```php
 if ($a != 2) { 
 $a = 2; 
 } 
@@ -777,7 +777,7 @@ $a = 2;
 
 If the conditional statement causes the line length to exceed the maximum line length and has several clauses, you *MUST* break the conditional into multiple lines. In such a case, break the line prior to a logic operator, and pad the line such that it aligns under the first character of the conditional clause. The closing paren in the conditional will then be placed on a line with the opening brace, with one space separating the two, at an indentation level equivalent to the opening control statement. 
 
-```
+```php
 if (($a == $b) 
 && ($b == $c) 
 || (Foo::CONST == $d) 
@@ -788,9 +788,9 @@ $a = $d;
 
 The intention of this latter declaration format is to prevent issues when adding or removing clauses from the conditional during later revisions. 
 
-For {{if}} statements that include {{elseif}} or {{else}}, the formatting conventions are similar to the {{if}} construct. The following examples demonstrate proper formatting for {{if}} statements with {{else}} and/or {{elseif}} constructs: 
+For `if` statements that include `elseif` or `else`, the formatting conventions are similar to the `if` construct. The following examples demonstrate proper formatting for `if` statements with `else` and/or `elseif` constructs: 
 
-```
+```php
 if ($a != 2) { 
 $a = 2; 
 } else { 
@@ -819,15 +819,15 @@ $a = $b;
 } 
 ``` 
 
-PHP allows statements to be written without braces in some circumstances. This coding standard makes no differentiation; all {{if}}, {{elseif}} or {{else}} statements *MUST* use braces. 
+PHP allows statements to be written without braces in some circumstances. This coding standard makes no differentiation; all `if`, `elseif` or `else` statements *MUST* use braces. 
 
 #### Switch 
 
-Control statements written with the {{switch}} statement *MUST* have a single space before the opening parenthesis of the conditional statement and after the closing parenthesis. 
+Control statements written with the `switch` statement *MUST* have a single space before the opening parenthesis of the conditional statement and after the closing parenthesis. 
 
-All content within the {{switch}} statement *MUST* be indented using four spaces. Content under each {{case}} statement *MUST* be indented using an additional four spaces. 
+All content within the `switch` statement *MUST* be indented using four spaces. Content under each `case` statement *MUST* be indented using an additional four spaces. 
 
-```
+```php
 switch ($numPeople) { 
 case 1: 
 break; 
@@ -840,12 +840,12 @@ break;
 } 
 ``` 
 
-The construct {{default}} *MAY* be omitted from a {{switch}} statement, but the code MUST contain a comment indicating deliberate omission in such cases. 
+The construct `default` *MAY* be omitted from a `switch` statement, but the code MUST contain a comment indicating deliberate omission in such cases. 
 
 {note} 
-It is sometimes useful to write a {{case}} statement which falls through to the next case by not including a {{break}} or {{return}} within that case. To distinguish these cases from bugs, any {{case}} statement where {{break}} or {{return}} are omitted *SHOULD* contain a comment indicating that the {{break}} was intentionally omitted if the case statement contains code that would execute. As an example: 
+It is sometimes useful to write a `case` statement which falls through to the next case by not including a `break` or `return` within that case. To distinguish these cases from bugs, any `case` statement where `break` or `return` are omitted *SHOULD* contain a comment indicating that the `break` was intentionally omitted if the case statement contains code that would execute. As an example: 
 
-```
+```php
 // Makes no sense insert comment after case A and B 
 switch ($foo) { 
 case 'a': 
@@ -882,7 +882,7 @@ All class files *MUST* contain a "file-level" docblock at the top of each file a
 Classes and interfaces referenced by annotations *MUST* follow the same resolution order as PHP. In other words: 
 
 * If the class is in the same namespace, simply refer to the class name without the namespace: 
-```
+```php
 namespace Foo\Component; 
 
 class Bar 
@@ -897,7 +897,7 @@ public function doSomething(Baz $baz)
 } 
 ``` 
 * If the class is in a subnamespace of the current namespace, refer to it relative to the current namespace: 
-```
+```php
 namespace Foo\Component; 
 
 class Bar 
@@ -912,7 +912,7 @@ public function doSomething(Adapter\Baz $baz)
 } 
 ``` 
 * If the class is imported, either via a namespace or explicit class name, use the name as specified by the import: 
-```
+```php
 namespace Foo\Component; 
 
 use Zend\EventManager\EventManager as Events, 
@@ -931,7 +931,7 @@ public function doSomething(Events $events, Log\Logger $log)
 } 
 ``` 
 * If the class is from another namespace, but not explicitly imported, provide a globally resolvable name: 
-```
+```php
 namespace Foo\Component; 
 
 class Bar 
@@ -947,14 +947,14 @@ public function doSomething(\Zend\EventManager\EventManager $events)
 ``` 
 
 {note} 
-This last case should rarely happen, primarily since you should be importing any dependencies. One case where it _may_ happen, however, is in {{@return}} annotations, as return types might be determined outside the class scope. 
+This last case should rarely happen, primarily since you should be importing any dependencies. One case where it _may_ happen, however, is in `@return` annotations, as return types might be determined outside the class scope. 
 {note} 
 
 #### Files 
 
 Every file that contains PHP code *MUST* have a docblock at the top of the file that contains these phpDocumentor tags at a minimum: 
 
-```
+```php
 /** 
 * Zend Framework (http://framework.zend.com/) 
 * 
@@ -968,7 +968,7 @@ Every file that contains PHP code *MUST* have a docblock at the top of the file 
 
 Every class *MUST* have a docblock that contains these phpDocumentor tags at a minimum: 
 
-```
+```php
 /** 
 * Short description for class 
 * 
@@ -984,10 +984,10 @@ Every function, including object methods, *MUST* have a docblock that contains a
 * All of the arguments 
 * All of the possible return values (even "void") 
 
-It is not necessary to use the {{@access}} annotation because the access level is already known from the {{public}}, {{private}}, or {{protected}} visibility modifier used to declare the function. 
+It is not necessary to use the `@access` annotation because the access level is already known from the `public`, `private`, or `protected` visibility modifier used to declare the function. 
 
-If a function or method may throw an exception, use {{@throws}} for all known exception classes: 
+If a function or method may throw an exception, use `@throws` for all known exception classes: 
 
-```
+```php
 @throws exceptionclass [description] 
 ```
