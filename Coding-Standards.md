@@ -6,7 +6,7 @@ TOC
 * [TOC](#toc)
 * [Overview](#Overview)
     * [Scope](#Scope)
-    * [Goals](#Goals)
+    * [Goals](#goals)
     * [Conventions](#Conventions)
 * [PHP File Formatting](#PHP-File-Formatting)
     * [General](#General)
