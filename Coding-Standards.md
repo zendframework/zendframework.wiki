@@ -3,7 +3,7 @@ Zend Framework 2 Coding Standards
 
 TOC 
 ---
-* [TOC](#TOC)
+* [TOC](#toc)
 * [Overview](#Overview)
     * [Scope](#Scope)
     * [Goals](#Goals)
@@ -73,7 +73,7 @@ Topics covered in Zend Framework's coding standards include:
 * Coding Style 
 * Inline Documentation 
 
-### <a name="Goals"></a>Goals 
+### Goals 
 
 Coding standards are important in any development project, but they are particularly important when many developers are working on the same project. Coding standards help ensure that the code is high quality, has fewer bugs, and can be easily maintained. 
 
