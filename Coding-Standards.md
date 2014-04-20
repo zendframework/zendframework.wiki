@@ -77,7 +77,7 @@ Topics covered in Zend Framework's coding standards include:
 
 Coding standards are important in any development project, but they are particularly important when many developers are working on the same project. Coding standards help ensure that the code is high quality, has fewer bugs, and can be easily maintained. 
 
-### <a name="Goals"></a>Conventions 
+### <a name="Conventions"></a>Conventions 
 
 This document attempts to follow [RFC 2119|http://www.ietf.org/rfc/rfc2119.txt]'s verbiage for indicating requirements. 
 
@@ -85,9 +85,9 @@ This document attempts to follow [RFC 2119|http://www.ietf.org/rfc/rfc2119.txt]'
 * *SHOULD* and *SHOULD NOT* indicate recommendations for which exceptions may exist 
 * *MAY* indicates truly optional requirements 
 
-## <a name="Goals"></a>PHP File Formatting 
+## <a name="PHP-File-Formatting"></a>PHP File Formatting 
 
-### <a name="Goals"></a>General 
+### <a name="General"></a>General 
 
 For files that contain only PHP code, the closing tag (`?>`) *MUST NOT* be used. It is not required by PHP, and omitting it prevents the accidental injection of trailing white space into the response. 
 
@@ -95,15 +95,15 @@ For files that contain only PHP code, the closing tag (`?>`) *MUST NOT* be used.
 Inclusion of arbitrary binary data as permitted by `\__HALT_COMPILER()` *MUST NOT* be used in PHP files in the Zend Framework project or files derived from them. Use of this feature is only permitted for some installation scripts. 
 
 
-### <a name="Goals"></a>Indentation 
+### <a name="Indentation"></a>Indentation 
 
 Indentation *MUST* consist of 4 spaces. Tabs *MUST NOT* be used for indentation. 
 
-### <a name="Goals"></a>Maximum Line Length 
+### <a name="Maximum-Line-Length"></a>Maximum Line Length 
 
 The target line length is 80 characters. That is to say, Zend Framework developers *SHOULD* strive keep each line of their code under 80 characters where possible and practical. However, longer lines are acceptable in some circumstances. The maximum length of any line of PHP code is 120 characters.
 
-### <a name="Goals"></a>Line Termination 
+### <a name="Line-Termination"></a>Line Termination 
 
 Line termination follows the Unix text file convention. Lines *MUST* end with a single linefeed (`LF`) character. Linefeed characters are represented as ordinal 10, or hexadecimal `0x0A`. 
 
@@ -114,7 +114,7 @@ There is one exception to this rule: the last line of a file *MUST NOT* end in a
 
 Finally, lines *MUST NOT* have whitespace characters preceding the linefeed character. This is to prevent versioning differences that affect only white characters at line endings. 
 
-## <a name="Goals"></a>Naming Conventions 
+## <a name="Naming-Conventions"></a>Naming Conventions 
 
 Zend Framework standardizes on a class naming convention whereby: 
 
@@ -123,7 +123,7 @@ Zend Framework standardizes on a class naming convention whereby:
 
 The root directory of a library contains a directory named after the top-level namespace; in the case of Zend Framework, the root directory would be "library/", as it contains the "Zend/" directory, which corresponds to the top-level namespace within the Zend Framework distribution. 
 
-### <a name="Goals"></a>Namespaces 
+### <a name="Namespaces"></a>Namespaces 
 
 Namespaces *MUST* contain only alphanumeric characters, the underscore, and, of course, the namespace separator (`\\`). 
 
@@ -136,7 +136,7 @@ Underscores in namespaces have no special meaning, and will not be translated to
 
 Code deployed alongside Zend Framework libraries but which is not part of the Zend Framework standard distribution *SHOULD* utilize separate namespaces. 
 
-### <a name="Goals"></a>Namespace Aliases 
+### <a name="Namespace-Aliases"></a>Namespace Aliases 
 
 When aliasing within ZF library code, the aliases *SHOULD* typically follow these patterns: 
 
@@ -153,7 +153,7 @@ use Zend\Filter\Int as IntFilter; // using suffix
 
 See also the section on "Import Statements" for additional standards related to aliasing and imports. 
 
-### <a name="Goals"></a>Classes 
+### <a name="Classes"></a>Classes 
 
 Class names *MUST* contain only alphanumeric characters and the underscore. Numbers are permitted in class names but are discouraged in most cases. Underscores are only permitted in place of the path separator; a class named "Do_Something" would map to the filename "Do/Something.php" (and potentially under a hierarchy named after any 
 
@@ -161,7 +161,7 @@ If a class name is comprised of more than one word, the first letter of each new
 
 See the class names in the standard and extras libraries for examples of this classname convention. 
 
-### <a name="Goals"></a>Abstract Classes 
+### <a name="Abstract-Classes"></a>Abstract Classes 
 
 Abstract classes follow the same conventions as classes, with one additional rule: abstract class names *SHOULD* begin with the term, "Abstract". As examples, "AbstractAdapter" and "AbstractWriter" are both considered valid abstract class names. 
 
@@ -213,7 +213,7 @@ public static function factory($uri)
 } 
 ``` 
 
-### <a name="Goals"></a>Interfaces 
+### <a name="Interfaces"></a>Interfaces 
 
 Interfaces follow the same conventions as classes, with two additional rules: interface *MUST* be nouns or adjectives and interface class names *SHOULD* end with the term, "Interface". As examples, "ServiceLocationInterface", "EventCollectionInterface", and "PluginLocatorInterface" are all considered appropriate interface names. 
 
@@ -227,7 +227,7 @@ interface class WriterInterface
 } 
 ``` 
 
-### <a name="Goals"></a>Filenames 
+### <a name="Filenames"></a>Filenames 
 
 All other PHP files *MUST* only use alphanumeric characters, underscores, and the dash character ("-"). Spaces are strictly prohibited. 
 
@@ -243,7 +243,7 @@ Zend/View/Helper/FormRadio.php
 
 File names *MUST* map to class names as described above. 
 
-### <a name="Goals"></a>Functions and Methods 
+### <a name="Functions-and-Methods"></a>Functions and Methods 
 
 Function names *MUST* contain only alphanumeric characters. Underscores are not permitted. Numbers are permitted in function names but are discouraged. 
 
@@ -267,7 +267,7 @@ For methods on objects that are declared with the "private" or "protected" modif
 
 Functions in the global scope (a.k.a "floating functions") *MAY* be used, but are discouraged. Consider wrapping these functions in a static class, or within a specific namespace. 
 
-### <a name="Goals"></a>Variables 
+### <a name="Variables"></a>Variables 
 
 Variable names *MUST* contain only alphanumeric characters. Underscores are not permitted. Numbers are permitted in variable names but are discouraged in most cases. 
 
@@ -277,7 +277,7 @@ As with function names, variable names *MUST* always start with a lowercase lett
 
 Verbosity is encouraged. Variables should always be as verbose as practical to describe the data that the developer intends to store in them. Terse variable names such as "$i" and "$n" are discouraged for all but the smallest loop contexts. If a loop contains more than 20 lines of code, the index variables should have more descriptive names. 
 
-### <a name="Goals"></a>Constants 
+### <a name="Constants"></a>Constants 
 
 Constant names *MAY* contain both alphanumeric characters and underscores. 
 
@@ -287,9 +287,9 @@ For example, `EMBED_SUPPRESS_EMBED_EXCEPTION` is permitted but `EMBED_SUPPRESSEM
 
 Constants *MUST* be defined as class members with the "const" modifier. Constants *MAY* be defined in the global scope or within namespaces. 
 
-## <a name="Goals"></a>Coding Style 
+## <a name="Coding-Style"></a>Coding Style 
 
-### <a name="Goals"></a>PHP Code Demarcation 
+### <a name="PHP-Code-Demarcation"></a>PHP Code Demarcation 
 
 PHP code *MUST* always be delimited by the full-form, standard PHP tags: 
 
@@ -303,9 +303,9 @@ The closing PHP tag (`?>`) *MUST* be omitted if no markup or code follows it.
 
 Short tags *MUST NOT* be used within Zend Framework library code, but *MAY* be used within view scripts. 
 
-### <a name="Goals"></a>Strings 
+### <a name="Strings"></a>Strings 
 
-#### <a name="Goals"></a>String Literals 
+#### <a name="String-Literals"></a>String Literals 
 
 When a string is literal (contains no variable substitutions), the apostrophe or "single quote" *SHOULD* be used to demarcate the string: 
 
@@ -313,7 +313,7 @@ When a string is literal (contains no variable substitutions), the apostrophe or
 $a = 'Example String'; 
 ``` 
 
-#### <a name="Goals"></a>String Literals Containing Apostrophes 
+#### <a name="String-Literals-Containing-Apostrophes"></a>String Literals Containing Apostrophes 
 
 When a literal string itself contains apostrophes, you *MAY* demarcate the string with quotation marks or "double quotes". This is especially useful for SQL statements: 
 
@@ -324,7 +324,7 @@ $sql = "SELECT `id`, `name` from `people` "
 
 This syntax is preferred over escaping apostrophes as it is much easier to read. 
 
-#### <a name="Goals"></a>Variable Substitution 
+#### <a name="Variable-Substitution"></a>Variable Substitution 
 
 Variable substitution *SHOULD* use either of the folowing forms: 
 
@@ -340,7 +340,7 @@ For consistency, this form *SHOULD NOT* be used:
 $greeting = "Hello ${name}, welcome back!"; 
 ``` 
 
-#### <a name="Goals"></a>String Concatenation 
+#### <a name="String-Concatenation"></a>String Concatenation 
 
 Strings *MUST* be concatenated using the "." operator. A space *MUST* always be added before and after the "." operator to improve readability: 
 
@@ -356,13 +356,13 @@ $sql = "SELECT `id`, `name` FROM `people` "
 . "ORDER BY `name` ASC "; 
 ``` 
 
-#### <a name="Goals"></a>Class Names In Strings 
+#### <a name="Class-Names-In-Strings"></a>Class Names In Strings 
 
 When referencing a class name in a string, the fully qualified class name *MUST* be provided, and *MUST NOT* include a preceding namespace separator. As an example, if in the namespace "Zend\Log", and referencing the class "StreamWriter" in the "Writer" subnamespace, you would use the string "Zend\Log\Writer\StreamWriter". 
 
-### <a name="Goals"></a>Arrays 
+### <a name="Arrays"></a>Arrays 
 
-#### <a name="Goals"></a>Numerically Indexed Arrays 
+#### <a name="Numerically-Indexed-Arrays"></a>Numerically Indexed Arrays 
 
 When declaring indexed arrays with the `array` function, a trailing space *MUST* be added after each comma delimiter to improve readability: 
 
@@ -390,7 +390,7 @@ $a, $b, $c,
 
 When using this latter declaration, you *SHOULD* use a trailing comma for the last item in the array; this minimizes the impact of adding new items on successive lines, and helps to ensure no parse errors occur due to a missing comma. 
 
-#### <a name="Goals"></a>Associative Arrays 
+#### <a name="Associative-Arrays"></a>Associative Arrays 
 
 When declaring associative arrays with the `array` construct, one *SHOULD* break the statement into multiple lines. In this case, each successive line *MUST* be padded with white space such that both the keys and the values are aligned: 
 
@@ -410,9 +410,9 @@ $sampleArray = array(
 
 When using this latter declaration, one *SHOULD* use a trailing comma for the last item in the array; this minimizes the impact of adding new items on successive lines, and helps to ensure no parse errors occur due to a missing comma. 
 
-### <a name="Goals"></a>Namespaces 
+### <a name="Namespaces"></a>Namespaces 
 
-#### <a name="Goals"></a>Namespace Declaration 
+#### <a name="Namespace-Declaration"></a>Namespace Declaration 
 
 Files *SHOULD* contain a single namespace; composing multiple namespaces in a single file is strongly discouraged. 
 
@@ -446,7 +446,7 @@ namespace Bar
 } 
 ``` 
 
-#### <a name="Goals"></a>Import Statements 
+#### <a name="Import-Statements"></a>Import Statements 
 
 All explicit dependencies used by a class *MUST* be imported. These include classes and interfaces used in method typehints and explicit `instanceof` type checks, classes directly instantiated, etc. Exceptions include: 
 
@@ -465,9 +465,9 @@ use Zend\View\PhpRenderer as View;
 
 Additionally, import statements *SHOULD* be in alphabetical order, to make scanning for entries predictable. 
 
-### <a name="Goals"></a>Classes 
+### <a name="Classes"></a>Classes 
 
-#### <a name="Goals"></a>Class Declaration 
+#### <a name="Class-Declaration"></a>Class Declaration 
 
 Classes *MUST* be named according to Zend Framework's naming conventions. 
 
@@ -523,7 +523,7 @@ BazInterface
 } 
 ``` 
 
-#### <a name="Goals"></a>Class Member Variables 
+#### <a name="Class-Member-Variables"></a>Class Member Variables 
 
 Member variables *MUST* be named according to Zend Framework's variable naming conventions. 
 
@@ -532,7 +532,7 @@ Any variables declared in a class *MUST* be listed at the top of the class, abov
 The `var` construct *MUST NOT* be used. Member variables *MUST* declare their visibility by using one of the `private`, `protected`, or `public` visibility modifiers. Giving access to member variables directly by declaring them as public *MAY* be done, but is discouraged in favor of accessor methods (`set` & 
 `get`). 
 
-### <a name="Goals"></a>Exceptions 
+### <a name="Exceptions"></a>Exceptions 
 
 Each component *MUST* have a marker "ExceptionInterface" interface. 
 
@@ -590,7 +590,7 @@ class DomainException extends \DomainException implements ExceptionInterface
 } 
 ``` 
 
-#### <a name="Goals"></a>Using Exceptions 
+#### <a name="Using-Exceptions"></a>Using Exceptions 
 
 Concrete exceptions *SHOULD NOT* be imported; instead, either use exception classes within your namespace, or import the Exception namespace you will use. 
 
@@ -638,9 +638,9 @@ __METHOD__,
 ``` 
 
 
-### <a name="Goals"></a>Functions and Methods 
+### <a name="Functions-and-Methods"></a>Functions and Methods 
 
-#### <a name="Goals"></a>Function and Method Declaration 
+#### <a name="Function-and-Method-Declaration"></a>Function and Method Declaration 
 
 Functions *MUST* be named according to Zend Framework's function naming conventions. 
 
@@ -735,7 +735,7 @@ return $this->bar;
 } 
 ``` 
 
-#### <a name="Goals"></a>Closure Definitions 
+#### <a name="Closure-Definitions"></a>Closure Definitions 
 
 Closure definitions generally follow the same rules as for functions and methods: 
 
@@ -785,7 +785,7 @@ return strtolower($x);
 }, $array); 
 ``` 
 
-#### <a name="Goals"></a>Function and Method Usage 
+#### <a name="Function-and-Method-Usage"></a>Function and Method Usage 
 
 Function arguments *MUST* be separated by a single trailing space after the comma delimiter. The following is an example of an acceptable invocation of a function that takes three arguments: 
 
@@ -811,9 +811,9 @@ $a, $b, $c,
 ), 2, 3); 
 ``` 
 
-### <a name="Goals"></a>Control Statements 
+### <a name="Control Statements"></a>Control Statements 
 
-#### <a name="Goals"></a>If/Else/Elseif 
+#### <a name="If-Else-Elseif"></a>If/Else/Elseif 
 
 Control statements based on the `if` and `elseif` constructs *MUST* have a single space before the opening parenthesis of the conditional and a single space after the closing parenthesis. 
 
@@ -873,7 +873,7 @@ $a = $b;
 
 PHP allows statements to be written without braces in some circumstances. This coding standard makes no differentiation; all `if`, `elseif` or `else` statements *MUST* use braces. 
 
-#### Switch 
+#### <a name="Switch"></a>Switch 
 
 Control statements written with the `switch` statement *MUST* have a single space before the opening parenthesis of the conditional statement and after the closing parenthesis. 
 
@@ -921,15 +921,15 @@ break;
 ``` 
 {note} 
 
-### <a name="Goals"></a>Inline Documentation 
+### <a name="Inline-Documentation"></a>Inline Documentation 
 
-#### <a name="Goals"></a>Documentation Format 
+#### <a name="Documentation-Format"></a>Documentation Format 
 
 All documentation blocks ("docblocks") *MUST* be compatible with the phpDocumentor format. Describing the phpDocumentor format is beyond the scope of this document. For more information, visit: [http://phpdoc.org/] 
 
 All class files *MUST* contain a "file-level" docblock at the top of each file and a "class-level" docblock immediately above each class. Examples of such docblocks can be found below. 
 
-#### <a name="Goals"></a>General Notes 
+#### <a name="General-Notes"></a>General Notes 
 
 Classes and interfaces referenced by annotations *MUST* follow the same resolution order as PHP. In other words: 
 
@@ -1002,7 +1002,7 @@ public function doSomething(\Zend\EventManager\EventManager $events)
 This last case should rarely happen, primarily since you should be importing any dependencies. One case where it _may_ happen, however, is in `@return` annotations, as return types might be determined outside the class scope. 
 {note} 
 
-#### <a name="Goals"></a>Files 
+#### <a name="Files"></a>Files 
 
 Every file that contains PHP code *MUST* have a docblock at the top of the file that contains these phpDocumentor tags at a minimum: 
 
@@ -1016,7 +1016,7 @@ Every file that contains PHP code *MUST* have a docblock at the top of the file 
 */ 
 ``` 
 
-#### <a name="Goals"></a>Classes 
+#### <a name="Classes"></a>Classes 
 
 Every class *MUST* have a docblock that contains these phpDocumentor tags at a minimum: 
 
@@ -1028,7 +1028,7 @@ Every class *MUST* have a docblock that contains these phpDocumentor tags at a m
 */ 
 ``` 
 
-#### <a name="Goals"></a>Functions 
+#### <a name="Functions"></a>Functions 
 
 Every function, including object methods, *MUST* have a docblock that contains at a minimum: 
 
