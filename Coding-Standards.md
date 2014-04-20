@@ -4,11 +4,11 @@ Zend Framework 2 Coding Standards
 TOC 
 ---
 * [TOC](#toc)
-* [Overview](#Overview)
-    * [Scope](#Scope)
+* [Overview](#overview)
+    * [Scope](#scope)
     * [Goals](#goals)
-    * [Conventions](#Conventions)
-* [PHP File Formatting](#PHP-File-Formatting)
+    * [Conventions](#conventions)
+* [PHP File Formatting](#php-file-formatting)
     * [General](#General)
     * [Indentation](#Indentation)
     * [Maximum Line Length](#Maximum-Line-Length)
