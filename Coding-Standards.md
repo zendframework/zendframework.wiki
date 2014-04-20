@@ -1042,4 +1042,4 @@ If a function or method may throw an exception, use `@throws` for all known exce
 
 ```php
 @throws exceptionclass [description] 
-```1
+```
