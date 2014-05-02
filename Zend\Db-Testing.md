@@ -55,7 +55,7 @@ Also, make sure to add the hostname `localhost/XE`, the `SYSTEM` username, and t
 
 Now, the Oracle integration tests should run.
 
-[zend-db-testing-oracle-running.jpg](zend-db-testing-oracle-running.jpg)
+![zend-db-testing-oracle-running.jpg](zend-db-testing-oracle-running.jpg)
 
 ### Db2
 
@@ -75,7 +75,7 @@ Once downloaded, install both according to the installer.  Remember passwords if
 
 At this point, I generally like to create a new database (even though it might not be needed), and create a new login that is assigned to that database.  See the screenshot below:
 
-[zend-db-testing-sql-server-user.jpg](zend-db-testing-sql-server-user.jpg) // image here
+![zend-db-testing-sql-server-user.jpg](zend-db-testing-sql-server-user.jpg) // image here
 
 Copy the phpunit.xml.dist to phpunit.xml.  At this point, remove the excluded test group _integration_ from the configuration file, along with _integration-sqlserver_.
 
@@ -83,5 +83,5 @@ Also, make sure to add the hostname `NAME-PC\SQLEXPRESS`, the `developer` userna
 
 Now, the SQL Server integration tests should run.
 
-[zend-db-testing-sql-server-running.jpg](zend-db-testing-sql-server-running.jpg)
+![zend-db-testing-sql-server-running.jpg](zend-db-testing-sql-server-running.jpg)
 
