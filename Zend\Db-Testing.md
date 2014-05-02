@@ -34,6 +34,8 @@ Oracle XE is ideal for testing.  There is a one-click installer for Windows, whi
 
 First, download the Zend Server VM, then load it into VirtualBox Manager, and turn it on.
 
+[Zend Server Virtualbox Download](https://www.zend.com/en/products/server/virtualbox)
+
 Once this happens, use the terminal to run the Oracle XE configuration script:
 
 ```console
