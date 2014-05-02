@@ -26,6 +26,8 @@ Integration tests can be enabled by ensuring there is a `phpunit.xml` file in pl
 
 ### MySQL, Postgres, & SQLite
 
+Generally speaking, these platforms have numerous installation guides for installing these DB platforms on your host machine (no virtual machine necessary).
+
 ### Oracle
 
 Oracle XE is ideal for testing.  There is a one-click installer for Windows, which is not covered here (also, you'd need to find the windows oci8 extension for whichever PHP you are using).  A better option is the Zend Server VM from the zend.com website.  This VM also has a working PHP installation with the Oracle OCI8 extension enabled.
