@@ -20,6 +20,13 @@ Zend\Db makes every attempt to isolate code in order to be able to test as much 
 
 Zend\Db\Adapter\Driver\* is the exception, as it's single responsibility is to connect to databases and wrap the PHP extension provided interface to these connections and resources.
 
+The important thing to remember about itegration tests is that 2 very important things need to be lined up:
+
+- the actual database platform must be installed correctly
+- the PHP extension responsible for connecting to this database must be installed and working
+
+These are the two hardest things to get lined up for a number of reasons on the more esoteric database platforms.
+
 ### All Databases - General Information
 
 Integration tests can be enabled by ensuring there is a `phpunit.xml` file in place.  Additionally, the `integration` group needs to be removed from the `excluded` groupings.
@@ -63,11 +70,37 @@ Now, the Oracle integration tests should run.
 
 ### Db2
 
-DB2 Express C is ideal for testing.  While there are minor differences between DB2 for linux/Windows and the IBM iSeries DB2, DB2 Express on linux is a good enough solution to test the db2 driver and connectivity.
+DB2 Express C is ideal for testing.  While there are minor differences between DB2 for linux/Windows and the IBM iSeries DB2, DB2 Express on linux is a good enough solution to test the db2 driver and connectivity.  In the following link is a document by IBM that describes setting up DB2 with the driver in Ubuntu Linux.  There are a number of ways to achieve the same solution, but this appears to be the most sane that does not require using the DB2 Express C installer in windows with Zend Server (for the actual DB2 driver.  Clearly, Windows one click installer is a good solution, but not idea based on the fact that you need licences for a Windows VM to run).
 
-To start, download the Ubuntu 12.10 VirtualBox image from http://virtualboxes.org/images/ubuntu/.
+[http://virtualboxes.org/images/ubuntu/](http://virtualboxes.org/images/ubuntu/)
 
-Next download 
+This document refers to use Ubuntu 12.04, which I've downloaded from here:
+
+[zend-db-testing-db2-setup-by-ibm.pdf](zend-db-testing-db2-setup-by-ibm.pdf)
+
+Follow the procedures in the above PDF, then install `composer`, and `git`.
+
+```console
+$ wget http://getcomposer.org/composer.phar
+$ sudo apt-get install git
+```
+
+Clone the ZF2 repository, then work on setting up the unit tests.  If you followed the directions, then you would only need to copy the `phpunit.xml.dist` to `phpunit.xml`, remove the following groups:
+
+- `integration`
+- `integration-ibm_db2`
+
+Then, add the following configuration:
+
+```xml
+<var name="ZEND_DB_ADAPTER_DRIVER_IBMDB2_USERNAME" value="db2inst1" />
+<var name="ZEND_DB_ADAPTER_DRIVER_IBMDB2_PASSWORD" value="db2inst1" />
+<var name="ZEND_DB_ADAPTER_DRIVER_IBMDB2_DATABASE" value="SAMPLE" />
+```
+
+Finally, run the integration tests:
+
+![zend-db-testing-db2-running.jpg](zend-db-testing-db2-running.jpg)
 
 ### SQL Server
 
