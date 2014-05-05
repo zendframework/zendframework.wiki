@@ -62,6 +62,13 @@ At this point, there is a working enough instance to test against.
 
 Copy the phpunit.xml.dist to phpunit.xml.  At this point, remove the excluded test group _integration_ from the configuration file, along with _integration-oracle_.
 
+```xml
+<var name="ZEND_DB_ADAPTER_DRIVER_OCI8_HOSTNAME" value="localhost/XE" />
+<var name="ZEND_DB_ADAPTER_DRIVER_OCI8_USERNAME" value="SYSTEM" />
+<var name="ZEND_DB_ADAPTER_DRIVER_OCI8_PASSWORD" value="zend1234" />
+<var name="ZEND_DB_ADAPTER_DRIVER_OCI8_DATABASE" value="" />
+```
+
 Also, make sure to add the hostname `localhost/XE`, the `SYSTEM` username, and the selected password from the configuration step.
 
 Now, the Oracle integration tests should run.
@@ -117,6 +124,13 @@ At this point, I generally like to create a new database (even though it might n
 Copy the phpunit.xml.dist to phpunit.xml.  At this point, remove the excluded test group _integration_ from the configuration file, along with _integration-sqlserver_.
 
 Also, make sure to add the hostname `NAME-PC\SQLEXPRESS`, the `developer` username, and the selected password from the user setup step.
+
+```xml
+<var name="ZEND_DB_ADAPTER_DRIVER_SQLSRV_HOSTNAME" value="RALPH-PC\SQLEXPRESS" />
+<var name="ZEND_DB_ADAPTER_DRIVER_SQLSRV_USERNAME" value="developer" />
+<var name="ZEND_DB_ADAPTER_DRIVER_SQLSRV_PASSWORD" value="developer" />
+<!--<var name="ZEND_DB_ADAPTER_DRIVER_SQLSRV_DATABASE" value="" />-->
+```
 
 Now, the SQL Server integration tests should run.
 
