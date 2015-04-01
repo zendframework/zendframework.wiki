@@ -9,6 +9,8 @@ This is a list of things to do for the split components process.
 - [ ] Create template for README.md
 - [ ] *Discuss if INSTALL.md is needed*
 - [ ] Adapt tooling for deploy releases
+- [ ] Create template for phpunit.xml.dist (actual one has hardcoded paths)
+- [ ] Create template for tests/Bootstrap.php (actual one has hardcoded paths)
 
 # By component
 - [ ] Move source code to {root}/src
@@ -37,8 +39,8 @@ This is a list of things to do for the split components process.
 
 - [ ] Remove old {root}/src/CONTRIBUTING.md
 - [ ] Add new {root}/CONTRIBUTING.md
-- [ ] Copy ZF2 tests/phpunit.xml.dist to {root}/test/phpunit.xml.dist
-- [ ] Copy ZF2 tests/Bootstrap.php to {root}/test/Bootstrap.php
+- [ ] Add new {root}/test/phpunit.xml.dist
+- [ ] Add new {root}/test/Bootstrap.php
 - [ ] Copy ZF2 tests/TestConfiguration.php.dist to {root}/test/TestConfiguration.php.dist
 - [ ] Remove unrelated switches from test/TestConfiguration.php.dist
 - [ ] Copy [LICENSE.txt](https://github.com/zendframework/zf2/blob/master/LICENSE.txt) from ZF2 main repository.
