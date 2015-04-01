@@ -50,3 +50,8 @@ This is a list of things to do for the split components process.
 
 - [ ] Migrate Issues
 - [ ] Migrate Pull Requests? (patch files)
+
+- [ ] Remove source code from ZF2 main repo
+- [ ] Remove test code from ZF2 main repo
+- [ ] Remove repo package from `"replace"` section of ZF2 composer.json
+- [ ] Add repo package to `"require"` section of ZF2 composer.json. Version constraint `"~2.5"`
