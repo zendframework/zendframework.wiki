@@ -1,0 +1,46 @@
+This is a list of things to do for the split components process.
+
+# Global
+- [ ] Create template for CONTRIBUTING.md. Could be like [this proposal](https://gist.github.com/Maks3w/863e30e4b7504593045c/0f5a738cd8f83d12fc3310e1076226757e5ee028)
+- [ ] Create template for Travis-CI (travis.yml)
+- [ ] Create template for PHP-CS-Fixer (.phpcs)
+- [ ] Create template for .gitignore. Could be like [ZF2 .gitignore](https://github.com/zendframework/zf2/blob/master/.gitignore) with `vendor` added (or just only vendor)
+- [ ] Create template for .gitattributes. Could be like [ZF2 .gitattributes](https://github.com/zendframework/zf2/blob/master/.gitattributes)
+- [ ] Create template for README.md
+- [ ] *Discuss if INSTALL.md is needed*
+- [ ] Adapt tooling for deploy releases
+
+# By component
+- [ ] Move source code to {root}/src
+- [ ] Move test code to {root}/test
+
+- [ ] Move composer.json from {root}/src/composer.json to {root}
+- [ ] Replace composer.json `homepage` with repo HTTPS URL
+- [ ] Replace composer.json `description` if blank
+- [ ] Replace PSR-0 autoload entry with PSR-4
+- [ ] Add PSR-4 autoload-dev entry
+- [ ] Replace `self.version` with `~2.5`
+- [ ] Add `require-dev`
+```json
+{
+  "fabpot/php-cs-fixer": "~1.0",
+  "phpunit/PHPUnit": "~4.0",
+  "satooshi/php-coveralls": "dev-master",
+  "phpunit/phpcov": "~2.0"
+}
+```
+- [ ] Add component specific `require-dev` dependencies
+- [ ] Test changes with `% composer validate`
+
+- [ ] Remove old {root}/src/README.md
+- [ ] Add new {root}/README.md
+
+- [ ] Remove old {root}/src/CONTRIBUTING.md
+- [ ] Add new {root}/CONTRIBUTING.md
+
+- [ ] Copy [LICENSE.txt](https://github.com/zendframework/zf2/blob/master/LICENSE.txt) from ZF2 main repository.
+- [ ] Copy [.coveralls.yml](https://github.com/zendframework/zf2/blob/master/.coveralls.yml) from ZF2 main repository.
+
+- [ ] Enable [Travis-CI](https://travis-ci.org/profile/zendframework)
+- [ ] Enable [Coveralls.io](https://coveralls.io/repos/new?name=zendframework)
+- [ ] Enable GitHub issues. (Repo Settings > Features/Issues)
