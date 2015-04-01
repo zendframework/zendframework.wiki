@@ -37,7 +37,10 @@ This is a list of things to do for the split components process.
 
 - [ ] Remove old {root}/src/CONTRIBUTING.md
 - [ ] Add new {root}/CONTRIBUTING.md
-
+- [ ] Copy ZF2 tests/phpunit.xml.dist to {root}/test/phpunit.xml.dist
+- [ ] Copy ZF2 tests/Bootstrap.php to {root}/Bootstrap.php
+- [ ] Copy ZF2 tests/TestConfiguration.php.dist to {root}/test/TestConfiguration.php.dist
+- [ ] Remove unrelated switches from test/TestConfiguration.php.dist
 - [ ] Copy [LICENSE.txt](https://github.com/zendframework/zf2/blob/master/LICENSE.txt) from ZF2 main repository.
 - [ ] Copy [.coveralls.yml](https://github.com/zendframework/zf2/blob/master/.coveralls.yml) from ZF2 main repository.
 
