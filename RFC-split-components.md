@@ -19,8 +19,8 @@ This is a list of things to do for the split components process.
 - [ ] Move composer.json from {root}/src/composer.json to {root}
 - [ ] Replace composer.json `homepage` with repo HTTPS URL
 - [ ] Replace composer.json `description` if blank
-- [ ] Replace PSR-0 autoload entry with PSR-4
-- [ ] Add PSR-4 autoload-dev entry
+- [ ] Replace path in autoload PSR-4
+- [ ] Add PSR-4 autoload-dev directive
 - [ ] Replace `self.version` with `~2.5`
 - [ ] Add `require-dev`
 ```json
