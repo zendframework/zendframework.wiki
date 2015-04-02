@@ -2,7 +2,7 @@ This is a list of things to do for the split components process.
 
 # Global
 - [ ] Create template for CONTRIBUTING.md. Could be like [this proposal](https://gist.github.com/Maks3w/863e30e4b7504593045c/0f5a738cd8f83d12fc3310e1076226757e5ee028)
-- [ ] Create template for Travis-CI (travis.yml)
+- [ ] Create template for Travis-CI (travis.yml). Could be like [this proposal](https://gist.github.com/Maks3w/04cfab3312374839529b)
 - [ ] Create template for PHP-CS-Fixer (.phpcs)
 - [ ] Create template for .gitignore. Could be like [ZF2 .gitignore](https://github.com/zendframework/zf2/blob/master/.gitignore) with `vendor` added (or just only vendor)
 - [ ] Create template for .gitattributes. Could be like [ZF2 .gitattributes](https://github.com/zendframework/zf2/blob/master/.gitattributes)
@@ -27,8 +27,7 @@ This is a list of things to do for the split components process.
 {
   "fabpot/php-cs-fixer": "~1.0",
   "phpunit/PHPUnit": "~4.0",
-  "satooshi/php-coveralls": "dev-master",
-  "phpunit/phpcov": "~2.0"
+  "satooshi/php-coveralls": "dev-master"
 }
 ```
 - [ ] Add component specific `require-dev` dependencies
