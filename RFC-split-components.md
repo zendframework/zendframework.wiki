@@ -13,6 +13,8 @@ This is a list of things to do for the split components process.
 - [ ] Create template for tests/Bootstrap.php (actual one has hardcoded paths)
 
 # By component
+- [ ] Match component repo name with packagist name (without zendframework part)
+- [ ] Edit repository URI in packagist UI
 - [ ] Move source code to {root}/src
 - [ ] Move test code to {root}/test
 
