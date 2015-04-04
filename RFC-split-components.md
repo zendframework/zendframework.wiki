@@ -51,7 +51,7 @@ This is a list of things to do for the split components process.
 - [ ] Enable [Coveralls.io](https://coveralls.io/repos/new?name=zendframework)
 - [ ] Enable GitHub issues. (Repo Settings > Features/Issues)
 
-- [ ] Migrate Issues
+- [ ] Migrate Issues. [Tool](https://github.com/google/github-issue-mover)
 - [ ] Migrate Pull Requests? (patch files)
 
 - [ ] Remove source code from ZF2 main repo
