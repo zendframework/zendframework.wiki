@@ -60,3 +60,5 @@ This is a list of things to do for the split components process.
 - [ ] Add repo package to `"require"` section of ZF2 composer.json. Version constraint `"~2.5"`
 
 - [ ] Turn on tests excluded from TestConfiguration.php for Travis-CI
+
+- [ ] Split zf2-documentation and move specific component documentation to the component repository (code and documentation together). TBD
