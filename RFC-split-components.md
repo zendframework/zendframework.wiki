@@ -49,6 +49,7 @@ This is a list of things to do for the split components process.
 
 - [ ] Enable [Travis-CI](https://travis-ci.org/profile/zendframework)
 - [ ] Enable [Coveralls.io](https://coveralls.io/repos/new?name=zendframework)
+- [ ] Enable [Packagist](https://packagist.org/) webhook
 - [ ] Enable GitHub issues. (Repo Settings > Features/Issues)
 
 - [ ] Migrate Issues. [Tool](https://github.com/google/github-issue-mover)
