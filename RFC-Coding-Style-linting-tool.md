@@ -45,7 +45,7 @@ The tool:
 | Easy to add      | Requires PR approval | Allow to use custom rules from T+0 |
 | Perf. Check.     | Only check changed files after the first whole scan | |
 | Perf. Fix.       |              |
-| Granular rules   | NO | |
+| Granular rules   | NO | NO |
 |  **CS rules**    | 3/8 | |
 
 1. Semantic versioning is only for SF projects. Rest of projects suffer of addition/deletion of default fixers.
