@@ -48,5 +48,5 @@ The tool:
 | Granular rules   | NO | |
 |  **CS rules**    | 3/8 | |
 
-*1 Semantic versioning is only for SF projects. Rest of projects suffer of addition/deletion of default fixers.
-*2 PHPCBF requires patch command. This is not compatible with Windows environments because a) Don't exists b) The GNU port fails due system line endings
+1. Semantic versioning is only for SF projects. Rest of projects suffer of addition/deletion of default fixers.
+2. PHPCBF requires patch command. This is not compatible with Windows environments because a) Don't exists b) The GNU port fails due system line endings
