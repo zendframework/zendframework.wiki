@@ -13,7 +13,7 @@ The tool:
 3. MUST provide a config file. We don't want to append too many arguments in command line.
 4. MUST be compatible with contributors environments and CI environments.
 5. MUST be `semantic versioning` compliant. i.e. Newer versions of the tool should not require to change the config file.
-6. MUST be allow exclude a file from check and fix.
+6. MUST allow exclude a file from check and fix.
 
 ## Optional
 
@@ -40,7 +40,7 @@ The tool:
 
 |                  | **PHP-CS-Fixer** | **PHP_CodeSniffer** |
 |------------------|------------------|---------------------|
-| **Requirements** |       5/6  *1    |                     |
+| **Requirements** |       5/6  *1    |       4/6 *2        |
 |   **Optional**   |       1/5        |                     |
 | Easy to add      | Requires PR approval | Allow to use custom rules from T+0 |
 | Perf. Check.     | Only check changed files after the first whole scan | |
@@ -49,3 +49,4 @@ The tool:
 |  **CS rules**    | 3/8 | |
 
 *1 Semantic versioning is only for SF projects. Rest of projects suffer of addition/deletion of default fixers.
+*2 PHPCBF requires patch command. This is not compatible with Windows environments because a) Don't exists b) The GNU port fails due system line endings
