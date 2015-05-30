@@ -46,6 +46,6 @@ The tool:
 | Perf. Check.     | Only check changed files after the first whole scan | |
 | Perf. Fix.       |              |
 | Granular rules   | NO | |
-|  **CS rules**    | 2/8 | |
+|  **CS rules**    | 3/8 | |
 
 *1 Semantic versioning is only for SF projects. Rest of projects suffer of addition/deletion of default fixers.
