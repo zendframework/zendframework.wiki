@@ -42,7 +42,7 @@ The tool:
 |------------------|------------------|---------------------|
 | **Requirements** |       5/6  *1    |       4/6 *2        |
 |   **Optional**   |       1/5        |                     |
-| Custom rules     | Requires PR approval | Just add the rule to config file (T+0) |
+| Custom rules     | Requires PR approval by the vendor | Just add the rule to config file (T+0) |
 | Perf. Check.     | Only check changed files after the first whole scan | |
 | Perf. Fix.       |              |
 | Granular rules   | NO | NO |
