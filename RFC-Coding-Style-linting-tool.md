@@ -28,11 +28,13 @@ The tool:
 2. PSR-2 checks and fixes
 3. PSR-4 checks and fixes.
 4. PHP Short array notation check and fix.
-5. File docblocks (copyright, LICENSE URL, ...) check and fix.
-6. Check for missing class docblocks.
-7. Check for missing method docblocks.
-8. Check for missing `@param`, `@throws`, `@return` tags where needed.
-9. Remove unused `use` imports.
+5. Remove unused `use` imports.
+
+## Docblock checks
+1. File docblocks (copyright, LICENSE URL, ...) check and fix.
+2. Check for missing class docblocks.
+3. Check for missing method docblocks.
+4. Check for missing `@param`, `@throws`, `@return` tags where needed.
 
 ## Tools comparison:
 
@@ -47,6 +49,7 @@ The tool:
 | Perf. Check.     | Only check changed files after the first whole scan | |
 | Perf. Fix.       |              |
 | Granular rules   | NO | NO |
-|  **CS rules**    | 4/9 | |
+|  **CS rules**    | 4/5 | 3/5 |
+|  **Docblock**    | 1/4 | 3/4 |
 
 1. Semantic versioning is only for SF projects. Rest of projects suffer of addition/deletion of default fixers.
