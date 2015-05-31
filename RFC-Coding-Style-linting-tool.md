@@ -32,6 +32,7 @@ The tool:
 6. Check for missing class docblocks.
 7. Check for missing method docblocks.
 8. Check for missing `@param`, `@throws`, `@return` tags where needed.
+9. Remove unused `use` imports.
 
 ## Tools comparison:
 
@@ -46,6 +47,6 @@ The tool:
 | Perf. Check.     | Only check changed files after the first whole scan | |
 | Perf. Fix.       |              |
 | Granular rules   | NO | NO |
-|  **CS rules**    | 3/8 | |
+|  **CS rules**    | 4/9 | |
 
 1. Semantic versioning is only for SF projects. Rest of projects suffer of addition/deletion of default fixers.
