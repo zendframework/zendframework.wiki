@@ -40,7 +40,7 @@ The tool:
 
 |                  | **PHP-CS-Fixer** | **PHP_CodeSniffer** |
 |------------------|------------------|---------------------|
-| **Requirements** |       5/6  *1    |       4/6 *2        |
+| **Requirements** |       5/6  *1    |       5/6           |
 |   **Optional**   |       1/5        |                     |
 | Custom rules     | Requires PR approval by the vendor | Just add the rule to config file (T+0) |
 | Perf. Check.     | Only check changed files after the first whole scan | |
@@ -49,4 +49,3 @@ The tool:
 |  **CS rules**    | 3/8 | |
 
 1. Semantic versioning is only for SF projects. Rest of projects suffer of addition/deletion of default fixers.
-2. PHPCBF requires patch command. This is not compatible with Windows environments because a) Don't exists b) The GNU port fails due system line endings
