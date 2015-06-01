@@ -45,9 +45,7 @@ The tool:
 |------------------|------------------|---------------------|
 | **Requirements** |       5/6  *1    |       5/6           |
 |   **Optional**   |       1/5        |                     |
-| Custom rules     | Requires PR approval by the vendor | Just add the rule to config file (T+0) |
-| Perf. Check.     | Only check changed files after the first whole scan | |
-| Perf. Fix.       |              |
+| Custom rules     | YES | YES |
 | Granular rules   | NO | NO |
 |  **CS rules**    | 4/5 | 3/5 |
 |  **Docblock**    | 1/4 | 3/4 |
