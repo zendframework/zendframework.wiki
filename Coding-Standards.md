@@ -173,12 +173,14 @@ Abstract classes follow the same conventions as classes, with one additional rul
 Abstract classes **SHOULD** be in the same namespace as concrete implementations. The following would be considered invalid usage: 
 
 ```php 
+// In library/Zend/Log/AbstractWriter.php:
 namespace Zend\Log; 
 
 abstract class AbstractWriter implements Writer 
 { 
 } 
 
+// In library/Zend/Log/Writer/StreamWriter.php:
 namespace Zend\Log\Writer; 
 
 use Zend\Log\AbstractWriter; 
@@ -238,13 +240,9 @@ All other PHP files **MUST** only use alphanumeric characters, underscores, and 
 
 Any file that contains PHP code **SHOULD** end with the extension `.php`, with the notable exception of view scripts. The following examples show acceptable filenames for Zend Framework classes: 
 
-```php 
-Zend/Db.php 
-
-Zend/Controller/Front.php 
-
-Zend/View/Helper/FormRadio.php 
-``` 
+- `Zend/Db.php`
+- `Zend/Controller/Front.php`
+- `Zend/View/Helper/FormRadio.php`
 
 File names **MUST** map to class names as described above. 
 
@@ -258,13 +256,9 @@ Verbosity is encouraged. Function names should be as verbose as is practical to 
 
 These are examples of acceptable names for functions: 
 
-```php
-filterInput() 
-
-getElementById() 
-
-widgetFactory() 
-``` 
+- `filterInput()`
+- `getElementById()`
+- `widgetFactory()`
 
 For object-oriented programming, accessors for instance or static variables **SHOULD** be prefixed with `get` or `set`. In implementing design patterns, such as the singleton or factory patterns, the name of the method **SHOULD** contain the pattern name where practical to more thoroughly describe behavior. 
 
@@ -324,7 +318,7 @@ When a literal string itself contains apostrophes, you **MAY** demarcate the str
 
 ```php
 $sql = "SELECT `id`, `name` from `people` " 
-. "WHERE `name`='Fred' OR `name`='Susan'"; 
+    . "WHERE `name`='Fred' OR `name`='Susan'"; 
 ``` 
 
 This syntax is preferred over escaping apostrophes as it is much easier to read. 
