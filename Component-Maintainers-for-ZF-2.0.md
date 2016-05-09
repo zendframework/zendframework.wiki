@@ -225,7 +225,7 @@ Components
   </tr>
   <tr>
   <td> Zend\Ldap </td>
-  <td> sgehrig, maks3w </td>
+  <td> sgehrig </td>
   <td> heiglandreas </td>
   <td> </td>
   </tr>
